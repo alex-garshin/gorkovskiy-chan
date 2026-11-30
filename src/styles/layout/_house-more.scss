@@ -34,7 +34,7 @@
   margin-top: 48px;
 }
 
-@media (max-width: 1479px) {
+@media (max-width: 1399px) {
   .house-more {
     padding: 64px 24px;
   }
@@ -48,7 +48,7 @@
   }
 }
 
-@media (max-width: 767px) {
+@media (max-width: 575px) {
   .house-more {
     padding: 40px 16px;
   }
@@ -60,6 +60,11 @@
   .house-more__slider {
     width: calc(100% + 16px);
     margin-right: -16px;
+  }
+
+  .house-more__slider .slider-nav--next {
+    // The slider extends 16px beyond the section's right padding.
+    right: 24px;
   }
 
   .house-more__action {

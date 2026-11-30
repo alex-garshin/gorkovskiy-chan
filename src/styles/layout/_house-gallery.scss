@@ -24,7 +24,7 @@
 }
 
 .house-gallery__media {
-  height: 660px;
+  aspect-ratio: 733 / 660;
   border-radius: 20px;
   overflow: hidden;
 }
@@ -37,24 +37,22 @@
   object-position: center;
 }
 
-@media (max-width: 1479px) {
+@media (max-width: 1399px) {
   .house-gallery {
     padding: 40px 24px 64px;
   }
 
   .house-gallery__media {
-    height: 480px;
     border-radius: 16px;
   }
 }
 
-@media (max-width: 767px) {
+@media (max-width: 575px) {
   .house-gallery {
     padding: 32px 16px 40px;
   }
 
   .house-gallery__media {
-    height: 320px;
     border-radius: 15px;
   }
 }

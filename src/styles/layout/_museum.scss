@@ -13,6 +13,14 @@
   margin-bottom: 50px;
 }
 
+.museum__head > .h2 + .section-head {
+  margin-top: 40px;
+}
+
+.museum__inner > .tags {
+  margin: 0 0 40px;
+}
+
 .museum__intro {
   max-width: 1100px;
   margin-bottom: 50px;
@@ -137,7 +145,7 @@
   }
 }
 
-@media (max-width: 1479px) {
+@media (max-width: 1399px) {
   .museum {
     padding: 64px 24px;
   }
@@ -156,7 +164,7 @@
   }
 }
 
-@media (max-width: 767px) {
+@media (max-width: 575px) {
   .museum {
     padding: 40px 16px;
   }

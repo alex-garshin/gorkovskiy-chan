@@ -4,6 +4,23 @@
   color: var(--color-white);
 }
 
+.story--light {
+  background: var(--color-cream);
+  color: var(--color-wood);
+}
+
+.story__heading {
+  max-width: var(--container);
+  margin: 0 auto 48px;
+  color: inherit;
+}
+
+.story--light .story__lead,
+.story--light .story__outro,
+.story--light .content {
+  color: var(--color-wood);
+}
+
 .story__inner {
   display: flex;
   gap: 20px;
@@ -74,11 +91,9 @@
   }
 }
 
-.story__lead {
-  font-size: 25px;
-}
-
-.story__outro {
+.story__lead,
+.story__outro,
+.story__content .content {
   font-size: 25px;
 }
 
@@ -92,25 +107,27 @@
   color: var(--color-white);
 }
 
-@media (max-width: 1479px) {
+@media (max-width: 1399px) {
   .story {
     padding: 64px 24px;
+  }
+
+  .story__heading {
+    margin-bottom: 32px;
   }
 
   .story__title {
     font-size: 40px;
   }
 
-  .story__lead {
+  .story__lead,
+  .story__outro,
+  .story__content .content {
     font-size: 22px;
-  }
-
-  .story__outro {
-    font-size: 18px;
   }
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 991px) {
   .story__inner {
     flex-wrap: wrap;
   }
@@ -125,13 +142,22 @@
   }
 }
 
-@media (max-width: 767px) {
+@media (max-width: 575px) {
   .story {
     padding: 40px 16px;
   }
 
+  .story__heading {
+    margin-bottom: 24px;
+  }
+
   .story__inner {
     flex-direction: column-reverse;
+  }
+
+  .story--light .story__inner {
+    flex-direction: column;
+    gap: 20px;
   }
 
   .story__tall,
@@ -150,6 +176,41 @@
     display: none;
   }
 
+  .story--light .story__stack {
+    display: flex;
+    order: 2;
+    height: auto;
+    gap: 16px;
+  }
+
+  .story--light .story__shot {
+    flex: 0 0 auto;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 478 / 326;
+  }
+
+  .story--light .story__content {
+    display: contents;
+  }
+
+  .story--light .story__lead {
+    order: 1;
+  }
+
+  .story--light .story__content > .h2 {
+    order: 3;
+    margin: 0;
+  }
+
+  .story--light .story__content > .content {
+    order: 4;
+  }
+
+  .story--light .story__tall {
+    order: 5;
+  }
+
   .story__shot {
     aspect-ratio: 478 / 326;
     flex: 1 1 0;
@@ -164,11 +225,9 @@
     font-size: 32px;
   }
 
-  .story__lead {
-    font-size: 15px;
-  }
-
-  .story__outro {
+  .story__lead,
+  .story__outro,
+  .story__content .content {
     font-size: 15px;
   }
 }

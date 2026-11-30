@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Контакты — Горьковский Чан</title>
+    <link rel="stylesheet" href="/src/styles/main.scss" />
+  </head>
+  <body>
+    {{> page-header}}
+    <main class="page page--contacts">
+      <section class="contacts-hero" aria-label="Этно-пространство Горьковский Чан">
+        <div class="hero__bg" aria-hidden="true">
+          <img src="/img/all-page/image%201.png" alt="" fetchpriority="high" />
+        </div>
+        <img class="contacts-hero__logo" src="/img/bg/logo.svg" alt="Горьковский Чан" />
+      </section>
+      <div class="booking" aria-hidden="true">
+        <div class="booking__box"></div>
+      </div>
+<section class="contacts" id="contacts" aria-labelledby="contacts-title">
+  <div class="contacts__inner">
+    <h1 class="contacts__title" id="contacts-title">Контакты</h1>
+    <address class="contacts__address">Нижегородская область, Городецкий район,<br class="contacts__break" /> деревня Фалино-Пестово</address>
+    <a class="btn btn-or contacts__route" href="#">Проложить маршрут</a>
+    <div class="contacts__contacts">
+      <a href="#">+7-930-250-03-69</a>
+      <a href="#">gorkiychan@yandex.ru</a>
+    </div>
+    <p class="contacts__hours">Принимаем звонки с 10:00 до 21:00</p>
+    <nav class="contacts__socials" aria-label="Мы в социальных сетях">
+      <a href="#"><img src="/img/icon/telegram.svg" alt="" width="24" height="24" />Telegram</a>
+      <a href="#"><img src="/img/icon/Max_logo.svg" alt="" width="24" height="24" />MAX</a>
+      <a href="#"><img src="/img/icon/vk.svg" alt="" width="24" height="24" />ВКонтакте</a>
+    </nav>
+    <div class="contacts__details">
+      <p>ИП Можаров Константин Владиславович</p>
+      <p>ИНН: 525911037730</p>
+    </div>
+  </div>
+</section>
+  <div class="contacts-map">
+    <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A8703eee4b3bba902792f89be3666d9697898f78337c7ab31f3ddc81dac50f267&amp;source=constructor" width="100%" height="350" title="Горьковский Чан на карте" loading="lazy" allowfullscreen></iframe>
+  </div>
+    </main>
+    <script type="module" src="/src/js/menu.js"></script>
+    <script type="module" src="/src/js/bar.js"></script>
+  </body>
+</html>

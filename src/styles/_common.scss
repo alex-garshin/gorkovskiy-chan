@@ -54,6 +54,8 @@ button {
   --color-cream: #e4dace;
   --color-cream-warm: #efe8dc;
   --color-card: #f5efe6;
+  --color-review-card: #f3eadf;
+  --color-review-muted: #bdb09c;
   --color-sand: #c9b7a0;
   --color-clay: #b9a585;
   --color-clay-soft: #b8a688;
@@ -144,7 +146,7 @@ body {
   font-size: var(--fs-text-sm);
 }
 
-@media (max-width: 1479px) {
+@media (max-width: 1399px) {
   .h2 {
     font-size: 40px;
   }
@@ -154,7 +156,7 @@ body {
   }
 }
 
-@media (max-width: 767px) {
+@media (max-width: 575px) {
   :root {
     --fs-title-home: 34px;
     --fs-title: 32px;
