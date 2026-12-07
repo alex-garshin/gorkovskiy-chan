@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Тотемы — музей под открытым небом — Горьковский Чан</title>
+    <link rel="stylesheet" href="/src/styles/main.scss" />
+  </head>
+  <body>
+    {{> page-header}}
+
+    <main class="page page--totems">
+      <section class="house-hero totems-hero" aria-labelledby="totems-title">
+        <div class="house-hero__bg totems-hero__bg" aria-hidden="true">
+          <img src="/img/totems/totems-head.png" alt="" />
+        </div>
+        <img
+          class="house-hero__mark totems-hero__mark"
+          src="/img/bg/logo.svg"
+          alt=""
+          aria-hidden="true"
+        />
+
+        <div class="house-hero__body totems-hero__body reveal-stagger">
+          <img
+            class="house-hero__logo reveal"
+            src="/img/bg/logo.svg"
+            alt="Горьковский Чан"
+          />
+          <h1 class="h1 house-hero__title totems-hero__title reveal" id="totems-title">
+            Музей под<br />открытым небом
+          </h1>
+          <p class="house-hero__text totems-hero__text reveal">
+            Во время прогулки по территории вы встретите десятки картин,
+            скульптур, старинных предметов и арт-объектов, привезённых из
+            разных уголков мира. Каждый экспонат появился здесь не случайно
+            и хранит свою историю.
+          </p>
+        </div>
+      </section>
+
+      <div class="booking reveal" aria-hidden="true">
+        <div class="booking__box"></div>
+      </div>
+
+      <section class="collection" aria-labelledby="collection-title" data-collection>
+        <div class="collection__inner">
+          <div class="collection__intro">
+            <h2 class="h2 collection__title" id="collection-title">Более 150 арт-объектов на территории этно-деревни</h2>
+            <p class="collection__description">Познакомьтесь с экспонатами нашей коллекции, их историей, символикой и скрытыми смыслами.</p>
+          </div>
+          <div class="collection__tabs" role="tablist" aria-label="Экспонаты коллекции">
+            <button class="btn collection__tab" type="button" role="tab" id="tab-totems" aria-controls="collection-totems" aria-selected="true">тотемы</button>
+            <button class="btn collection__tab" type="button" role="tab" id="tab-paintings" aria-controls="collection-paintings" aria-selected="false" tabindex="-1">картины</button>
+          </div>
+          <div class="collection__grid" id="collection-totems" role="tabpanel" aria-labelledby="tab-totems" tabindex="0">
+            <button class="collection-card" type="button" data-exhibit="chief" data-exhibit-category="totems" aria-label="Вождь с трубкой мира">
+              <span class="collection-card__image"><img src="/img/totems/totems-head.png" alt="" loading="lazy" /></span>
+              <span class="collection-card__head"><span class="h3 collection-card__title">Вождь с трубкой мира</span><span class="collection-card__arrow" aria-hidden="true"></span></span>
+              <span class="collection-card__text">Трубка мира — символ согласия и единства между племенами</span>
+            </button>
+            <button class="collection-card" type="button" data-exhibit="equality" data-exhibit-category="totems" aria-label="Тотем равенства">
+              <span class="collection-card__image"><img src="/img/totems/totems-head.png" alt="" loading="lazy" /></span>
+              <span class="collection-card__head"><span class="h3 collection-card__title">Тотем равенства</span><span class="collection-card__arrow" aria-hidden="true"></span></span>
+              <span class="collection-card__text">Символ объединения всех людей в чане</span>
+            </button>
+            <button class="collection-card" type="button" data-exhibit="rod" data-exhibit-category="totems" aria-label="Бог Род">
+              <span class="collection-card__image"><img src="/img/totems/totems-head.png" alt="" loading="lazy" /></span>
+              <span class="collection-card__head"><span class="h3 collection-card__title">Бог Род</span><span class="collection-card__arrow" aria-hidden="true"></span></span>
+              <span class="collection-card__text">Род — это отец всего сущего на земле.</span>
+            </button>
+            <button class="collection-card" type="button" data-exhibit="odin" data-exhibit-category="totems" aria-label="Бог Один">
+              <span class="collection-card__image"><img src="/img/totems/totems-head.png" alt="" loading="lazy" /></span>
+              <span class="collection-card__head"><span class="h3 collection-card__title">Бог Один</span><span class="collection-card__arrow" aria-hidden="true"></span></span>
+              <span class="collection-card__text">Верховный бог скандинавской мифологии, покровитель воинов, мудрости и магии</span>
+            </button>
+            <button class="collection-card" type="button" data-exhibit="thor" data-exhibit-category="totems" aria-label="Бог Тор">
+              <span class="collection-card__image"><img src="/img/totems/totems-head.png" alt="" loading="lazy" /></span>
+              <span class="collection-card__head"><span class="h3 collection-card__title">Бог Тор</span><span class="collection-card__arrow" aria-hidden="true"></span></span>
+              <span class="collection-card__text">Бог грома и молний, защитник людей и покровитель плодородия.</span>
+            </button>
+            <button class="collection-card" type="button" data-exhibit="eagle" data-exhibit-category="totems" aria-label="Орёл">
+              <span class="collection-card__image"><img src="/img/totems/totems-head.png" alt="" loading="lazy" /></span>
+              <span class="collection-card__head"><span class="h3 collection-card__title">Орёл</span><span class="collection-card__arrow" aria-hidden="true"></span></span>
+              <span class="collection-card__text">Священная птица Перуна, символ силы, мужества и власти.</span>
+            </button>
+          </div>
+          <div class="collection__grid" id="collection-paintings" role="tabpanel" aria-labelledby="tab-paintings" tabindex="0" hidden>
+            <button class="collection-card collection-card--painting" type="button" data-exhibit="woman" data-exhibit-category="paintings" aria-label="Первозданная женщина">
+              <span class="collection-card__image"><img src="/img/totems/totems-head.png" alt="" loading="lazy" /></span>
+              <span class="collection-card__head"><span class="h3 collection-card__title">Первозданная женщина</span><span class="collection-card__arrow" aria-hidden="true"></span></span>
+              <span class="collection-card__text">Архетип женской природы, внутренней силы, интуиции и созидательной энергии</span>
+            </button>
+            <button class="collection-card collection-card--painting" type="button" data-exhibit="whale" data-exhibit-category="paintings" aria-label="Чудо-юдо-рыба-кит">
+              <span class="collection-card__image"><img src="/img/totems/totems-head.png" alt="" loading="lazy" /></span>
+              <span class="collection-card__head"><span class="h3 collection-card__title">Чудо-юдо-рыба-кит</span><span class="collection-card__arrow" aria-hidden="true"></span></span>
+              <span class="collection-card__text">Сказочный образ, символизирующий освобождение, очищение и возрождение</span>
+            </button>
+            <button class="collection-card collection-card--painting" type="button" data-exhibit="father-son" data-exhibit-category="paintings" aria-label="Отец и сын">
+              <span class="collection-card__image"><img src="/img/totems/totems-head.png" alt="" loading="lazy" /></span>
+              <span class="collection-card__head"><span class="h3 collection-card__title">Отец и сын</span><span class="collection-card__arrow" aria-hidden="true"></span></span>
+              <span class="collection-card__text">Символ преемственности поколений, отцовской силы и поддержки</span>
+            </button>
+            <button class="collection-card collection-card--painting" type="button" data-exhibit="firebird" data-exhibit-category="paintings" aria-label="Жар-птица">
+              <span class="collection-card__image"><img src="/img/totems/totems-head.png" alt="" loading="lazy" /></span>
+              <span class="collection-card__head"><span class="h3 collection-card__title">Жар-птица</span><span class="collection-card__arrow" aria-hidden="true"></span></span>
+              <span class="collection-card__text">Символ счастья, мечты и судьбоносных перемен</span>
+            </button>
+            <button class="collection-card collection-card--painting" type="button" data-exhibit="dragon" data-exhibit-category="paintings" aria-label="Змей Горыныч">
+              <span class="collection-card__image"><img src="/img/totems/totems-head.png" alt="" loading="lazy" /></span>
+              <span class="collection-card__head"><span class="h3 collection-card__title">Змей Горыныч</span><span class="collection-card__arrow" aria-hidden="true"></span></span>
+              <span class="collection-card__text">Символ могущества, преодоления страхов и возрождения</span>
+            </button>
+            <button class="collection-card collection-card--painting" type="button" data-exhibit="semargl" data-exhibit-category="paintings" aria-label="Семаргл">
+              <span class="collection-card__image"><img src="/img/totems/totems-head.png" alt="" loading="lazy" /></span>
+              <span class="collection-card__head"><span class="h3 collection-card__title">Семаргл</span><span class="collection-card__arrow" aria-hidden="true"></span></span>
+              <span class="collection-card__text">Символ жизненной силы, защиты и благополучия</span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/js/menu.js"></script>
+    <script type="module" src="/src/js/bar.js"></script>
+    <script type="module" src="/src/js/reveal.js"></script>
+    <script type="module" src="/src/js/collection.js"></script>
+  </body>
+</html>

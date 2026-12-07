@@ -1,0 +1,221 @@
+.collection {
+  padding: 120px 48px 80px;
+  color: var(--color-wood);
+}
+
+.collection__inner {
+  max-width: var(--container);
+  margin: 0 auto;
+}
+
+.collection__intro {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.collection__description {
+  position: relative;
+  margin: 0;
+  padding: 16px 0 16px 48px;
+  border-left: 1px solid currentColor;
+  font-size: 20px;
+  line-height: 1.25;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: -6px;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: currentColor;
+    transform: translateY(-50%);
+  }
+}
+
+.collection__tabs {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  max-width: 680px;
+  margin: 64px auto 80px;
+  padding: 12px;
+  border-radius: 16px;
+  background: var(--color-cream-warm);
+
+  &::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    top: 12px;
+    bottom: 12px;
+    left: 12px;
+    width: calc((100% - 24px) / 2);
+    border-radius: 15px;
+    background: var(--color-clay);
+    transition: transform 0.3s ease;
+  }
+
+  &.is-paintings::before {
+    transform: translateX(100%);
+  }
+}
+
+.collection__tab {
+  flex: 1;
+  color: inherit;
+
+  &[aria-selected='true'] {
+    color: var(--color-white);
+  }
+}
+
+.collection__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.collection-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 24px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--color-forest);
+  color: var(--color-white);
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+
+  &--painting {
+    background: #e99344;
+  }
+}
+
+.collection-card__image {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 1.24;
+  max-height: 370px;
+  border-radius: 12px;
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+}
+
+.collection-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100%;
+  min-height: 76px;
+  margin: 24px 0;
+}
+
+.collection-card__arrow {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 66px;
+  height: 66px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  font-size: 0;
+  transition: background-color 0.25s ease;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 12px;
+    height: 20px;
+    background: currentColor;
+    mask: url('/img/icon/arrow.svg') center / contain no-repeat;
+    -webkit-mask: url('/img/icon/arrow.svg') center / contain no-repeat;
+    transform: translate(-50%, -50%) rotate(180deg);
+  }
+}
+
+@media (hover: hover) {
+  .collection-card:hover {
+    background: var(--color-forest-hover);
+  }
+
+  .collection-card--painting:hover {
+    background: var(--color-accent-hover);
+  }
+
+  .collection-card:hover .collection-card__arrow {
+    background: rgba(255, 255, 255, 0.18);
+  }
+}
+
+.collection-card:focus-visible,
+.collection__tab:focus-visible {
+  outline: 3px solid var(--color-wood);
+  outline-offset: 4px;
+}
+
+.collection-card__text {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+  margin-bottom: 20px;
+  font-size: 20px;
+  line-height: 1.3;
+}
+
+@media (max-width: 1399px) {
+  .collection { padding: 80px 24px 64px; }
+  .collection__intro { gap: 32px; }
+  .collection__description { padding-left: 32px; font-size: 18px; }
+  .collection-card { padding: 20px; }
+  .collection-card__text { font-size: 18px; }
+}
+
+@media (max-width: 991px) {
+  .collection__intro { grid-template-columns: 1fr; }
+  .collection__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .collection__tabs { margin: 40px auto; }
+}
+
+@media (max-width: 575px) {
+  .collection { padding: 48px 16px; }
+  .collection__description { padding-left: 24px; font-size: 16px; }
+  .collection__grid { grid-template-columns: 1fr; gap: 16px; }
+  .collection-card__head { margin: 20px 0; min-height: 60px; }
+  .collection-card__text { margin-bottom: 8px; font-size: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .collection__tabs::before,
+  .collection__tab {
+    transition: none;
+  }
+
+  .collection-card,
+  .collection-card__arrow {
+    transition: none;
+  }
+}
