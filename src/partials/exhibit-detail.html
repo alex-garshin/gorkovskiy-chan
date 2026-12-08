@@ -1,0 +1,55 @@
+<section class="exhibit-detail" id="exhibit" aria-labelledby="exhibit-title">
+  <div class="exhibit-detail__inner reveal">
+    <a class="exhibit-detail__back" href="/totems/?category={{exhibit.category}}#collection">← К коллекции</a>
+    <div class="exhibit-detail__layout">
+      <div class="exhibit-detail__gallery" data-exhibit-gallery>
+        <div class="exhibit-detail__rail">
+          <button type="button" class="exhibit-detail__gallery-arrow" data-gallery-prev aria-label="Предыдущее фото"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15.5L12 8.5L19 15.5" /></svg></button>
+          <div class="exhibit-detail__thumbnails" aria-label="Ракурсы экспоната">
+          <button type="button" class="exhibit-detail__thumb" data-photo-position="center" aria-label="Общий вид" aria-pressed="true"><img src="/img/totems/totems-head.png" alt="" /></button>
+          <button type="button" class="exhibit-detail__thumb" data-photo-position="left" aria-label="Левая часть" aria-pressed="false"><img src="/img/totems/totems-head.png" alt="" style="object-position:left" /></button>
+          <button type="button" class="exhibit-detail__thumb" data-photo-position="right" aria-label="Правая часть" aria-pressed="false"><img src="/img/totems/totems-head.png" alt="" style="object-position:right" /></button>
+          <button type="button" class="exhibit-detail__thumb" data-photo-position="center top" aria-label="Верхняя часть" aria-pressed="false"><img src="/img/totems/totems-head.png" alt="" style="object-position:top" /></button>
+          <button type="button" class="exhibit-detail__thumb" data-photo-position="center" aria-label="Колесо перерождения" aria-pressed="false"><img src="/img/wheel-of-rebirth.png" alt="" /></button>
+          <button type="button" class="exhibit-detail__thumb" data-photo-position="center" aria-label="Дом вождя" aria-pressed="false"><img src="/img/houses/dom-vojdya.png" alt="" /></button>
+        </div>
+          <button type="button" class="exhibit-detail__gallery-arrow" data-gallery-next aria-label="Следующее фото"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5L12 15.5L19 8.5" /></svg></button>
+        </div>
+        <div class="exhibit-detail__photo">
+          <img data-main-photo src="/img/totems/totems-head.png" alt="{{exhibit.title}} — временное фото территории" />
+          <button type="button" class="exhibit-detail__expand" aria-label="Открыть фотографию в полном размере"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M23 17L33 7M24 7H33V16M17 23L7 33M7 24V33H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></button>
+        </div>
+      </div>
+      <div class="exhibit-detail__content">
+        <span class="exhibit-detail__category">{{exhibit.label}}</span>
+        <h2 class="h2" id="exhibit-title">{{exhibit.title}}</h2>
+        <div class="exhibit-detail__text">
+          <h3>История и происхождение:</h3>
+          <p>{{exhibit.history}}</p>
+          <h3>Символика и смысл:</h3>
+          <p>{{exhibit.meaning}}</p>
+        </div>
+        <ul class="exhibit-detail__symbols" aria-label="Символы экспоната">
+          {{#each exhibit.symbols}}
+          <li><img class="exhibit-detail__icon" src="/img/icon/{{icon}}.svg" alt="" /><strong>{{text}}</strong></li>
+          {{/each}}
+        </ul>
+      </div>
+    </div>
+    <nav class="exhibit-detail__navigation" aria-label="Навигация по экспонатам">
+      <a data-exhibit-prev href="/totems/card/?id={{exhibit.previous}}"><svg viewBox="0 0 18 30" aria-hidden="true"><path d="M15 3L3 15L15 27" /></svg><span>Предыдущий тотем</span></a>
+      <span class="exhibit-detail__counter">{{exhibit.position}} / {{exhibit.total}}</span>
+      <a data-exhibit-next href="/totems/card/?id={{exhibit.next}}"><span>Следующий тотем</span><svg viewBox="0 0 18 30" aria-hidden="true"><path d="M3 3L15 15L3 27" /></svg></a>
+    </nav>
+  </div>
+</section>
+
+<dialog class="exhibit-lightbox" aria-label="Просмотр фотографий экспоната">
+  <div class="exhibit-lightbox__body">
+    <button class="exhibit-lightbox__close" type="button" aria-label="Закрыть фотографии"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5L19 19M19 5L5 19" /></svg></button>
+    <button class="exhibit-lightbox__prev" type="button" aria-label="Предыдущее фото"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4L7 12L15 20" /></svg></button>
+    <div class="exhibit-lightbox__stage"><img alt="" /></div>
+    <button class="exhibit-lightbox__next" type="button" aria-label="Следующее фото"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4L17 12L9 20" /></svg></button>
+    <span class="exhibit-lightbox__counter" aria-live="polite"></span>
+  </div>
+</dialog>

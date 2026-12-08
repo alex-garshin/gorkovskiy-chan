@@ -1,6 +1,9 @@
 import { defineConfig } from 'vite'
 import { resolve } from 'node:path'
 import handlebars from 'vite-plugin-handlebars'
+import { readFileSync } from 'node:fs'
+
+const exhibits = JSON.parse(readFileSync(new URL('./src/data/exhibits.json', import.meta.url), 'utf8'))
 
 const root = import.meta.dirname
 
@@ -8,7 +11,7 @@ const root = import.meta.dirname
 function redirectDirectoryPages(server) {
   server.middlewares.use((req, res, next) => {
     const url = new URL(req.url, 'http://localhost')
-    if (!['/contacts', '/house', '/banya', '/totems'].includes(url.pathname)) {
+    if (!['/contacts', '/house', '/banya', '/totems', '/totems/card'].includes(url.pathname)) {
       next()
       return
     }
@@ -30,6 +33,7 @@ export default defineConfig({
       context(pagePath) {
         const path = String(pagePath).replaceAll('\\', '/')
         return {
+          exhibit: path.includes('/totems/card/') ? exhibits[0] : undefined,
           home: /\/(house|banya|contacts|totems)(\/|$)/.test(path) ? '/' : '',
         }
       },
@@ -51,6 +55,7 @@ export default defineConfig({
         banya: resolve(root, 'banya/index.html'),
         contacts: resolve(root, 'contacts/index.html'),
         totems: resolve(root, 'totems/index.html'),
+        exhibit: resolve(root, 'totems/card/index.html'),
       },
     },
   },

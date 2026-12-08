@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{exhibit.title}} — Горьковский Чан</title>
+    <link rel="stylesheet" href="/src/styles/main.scss" />
+  </head>
+  <body>
+    {{> page-header}}
+    <main class="page page--totems">
+      {{> totems-hero}}
+      <div class="booking reveal" aria-hidden="true"><div class="booking__box"></div></div>
+      {{> exhibit-detail}}
+    </main>
+    <script type="module" src="/src/js/menu.js"></script>
+    <script type="module" src="/src/js/bar.js"></script>
+    <script type="module" src="/src/js/reveal.js"></script>
+    <script type="module" src="/src/js/exhibit-detail.js"></script>
+  </body>
+</html>

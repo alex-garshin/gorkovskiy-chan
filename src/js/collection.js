@@ -39,4 +39,8 @@ document.querySelectorAll('[data-collection]').forEach((collection) => {
       tabs[next].focus()
     })
   })
+
+  const category = new URLSearchParams(window.location.search).get('category')
+  const initialTab = tabs.find((tab) => tab.id === `tab-${category}`)
+  if (initialTab) select(initialTab)
 })
