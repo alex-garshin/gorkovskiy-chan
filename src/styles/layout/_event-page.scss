@@ -1,0 +1,231 @@
+.events-hero {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.events-hero__bg::after {
+  background: linear-gradient(90deg, rgba(36, 52, 39, 0.7), rgba(36, 52, 39, 0.25)),
+    linear-gradient(180deg, rgba(36, 52, 39, 0.2), transparent 70%);
+}
+
+.events-hero__body { gap: 36px; }
+.events-hero__title { max-width: 1000px; }
+.events-hero__text { max-width: 860px; line-height: 1.25; }
+.events-hero__mark {
+  right: max(48px, calc((100% - var(--container)) / 2));
+  width: min(22vw, 370px);
+}
+
+.events-formats { padding-top: 64px; }
+.events-formats__tabs { max-width: 1060px; margin: 0 auto 64px; }
+.events-formats__tabs .btn { height: auto; min-height: 76px; padding: 16px 20px; font-size: 30px; line-height: 1.2; }
+.events-formats__tabs.is-author::before { transform: translateX(100%); }
+.events-formats .celebration__ideas { margin-top: 0; }
+
+@media (min-width: 1400px) {
+  .events-hero__title { font-size: clamp(64px, 4.2vw, 80px); max-width: 65%; }
+  .events-hero__text { max-width: 55%; }
+}
+
+@media (max-width: 1399px) {
+  .events-hero__title { max-width: 760px; }
+  .events-hero__text { max-width: 640px; }
+  .events-hero__mark { right: 24px; width: 22vw; }
+  .events-formats__tabs .btn { font-size: 24px; }
+}
+
+@media (max-width: 767px) {
+  .events-formats__tabs .btn { font-size: 18px; padding: 12px 8px; }
+}
+
+@media (max-width: 575px) {
+  .events-hero__body { gap: 24px; }
+  .events-hero__title { font-size: 36px; }
+  .events-hero__text { font-size: 16px; }
+  .events-formats { padding-top: 40px; }
+  .events-formats__tabs { margin-bottom: 36px; }
+  .events-formats__tabs .btn { min-height: 64px; font-size: 16px; }
+}
+
+// Full-width banners alternate with cards aligned to the shared container.
+.events-formats {
+  padding-right: 0;
+  padding-left: 0;
+  padding-bottom: 0;
+}
+.events-formats > .celebration__inner { max-width: none; }
+.events-formats__tabs,
+.events-formats [role='tabpanel'] > .celebration__head,
+.private-event,
+.events-formats [role='tabpanel'] > .celebration__ideas,
+.event-benefits {
+  width: calc(100% - 96px);
+  max-width: var(--container);
+  margin-right: auto;
+  margin-left: auto;
+}
+.events-formats__tabs { max-width: 1060px; }
+.events-formats [role='tabpanel'][hidden] { display: none; }
+.private-event {
+  margin-top: 64px;
+  margin-bottom: 64px;
+  padding: 70px;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--color-cream-warm);
+}
+.private-event__text { margin: 44px 0 60px; font-size: 25px; line-height: 1.3; }
+.private-event__gallery { position: relative; }
+.private-event__gallery .swiper { overflow: visible; }
+.private-event__gallery .swiper-slide { height: auto; }
+.private-event__gallery .swiper-slide img {
+  width: 100%;
+  aspect-ratio: 1.11;
+  border-radius: var(--radius);
+  object-fit: cover;
+}
+.private-event__gallery .slider-nav { z-index: 3; }
+.birthday-gift {
+  padding: 90px 48px;
+  background: linear-gradient(90deg, rgba(36, 52, 39, 0.88), rgba(0, 0, 0, 0.7)), url('/img/event-dr-banner.png') center / cover;
+  color: var(--color-white);
+}
+.birthday-gift__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 80px;
+  max-width: var(--container);
+  margin: 0 auto;
+}
+.birthday-gift .h2 { font-size: 64px; line-height: 1.15; }
+.birthday-gift p { margin: 0 0 40px; font-size: 25px; line-height: 1.3; }
+.birthday-gift small { font-size: 14px; }
+.event-request {
+  padding: 72px 0;
+  background: linear-gradient(90deg, rgba(36, 52, 39, 0.9), rgba(36, 52, 39, 0.45)), url('/img/bg/form-bg.png') center / cover;
+  color: var(--color-white);
+  scroll-margin-top: 24px;
+}
+.event-request__inner {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: calc(100% - 96px);
+  align-items: center;
+  gap: 100px;
+  max-width: var(--container);
+  margin: 0 auto;
+}
+.event-request__intro p { max-width: 520px; margin: 70px 0 0; font-size: 25px; line-height: 1.3; }
+.event-request__form { display: grid; gap: 20px; width: 100%; min-width: 0; }
+.event-request__row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.event-request__consent { margin: 32px 0 24px; }
+.event-request__form .btn { justify-self: start; }
+.event-request__status { margin: 0; font-size: 16px; line-height: 1.4; }
+.event-benefits { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; padding: 48px 0; }
+.event-benefit { padding: 40px 32px; border-radius: var(--radius); background: var(--color-cream-warm); }
+.event-benefit__head { display: flex; align-items: center; gap: 26px; color: var(--color-brown); }
+.event-benefit__head img { width: 56px; height: 56px; object-fit: contain; flex-shrink: 0; }
+.event-benefit h3 { margin: 0; font-size: 25px; line-height: 1.2; }
+.event-benefit p { margin: 36px 0 0; font-size: 20px; line-height: 1.3; }
+
+@media (max-width: 1399px) {
+  .events-formats__tabs,
+  .events-formats [role='tabpanel'] > .celebration__head,
+  .private-event,
+  .events-formats [role='tabpanel'] > .celebration__ideas,
+  .event-benefits { width: calc(100% - 48px); }
+  .private-event { margin-top: 48px; margin-bottom: 48px; padding: 48px; }
+  .private-event__text { margin: 32px 0 40px; font-size: 20px; }
+  .birthday-gift { padding: 64px 24px; }
+  .event-request { padding: 64px 0; }
+  .event-request__inner { width: calc(100% - 48px); }
+  .birthday-gift__inner, .event-request__inner { gap: 48px; }
+  .birthday-gift .h2 { font-size: 48px; }
+  .birthday-gift p, .event-request__intro p { font-size: 20px; }
+  .event-request__form .field__label { font-size: 20px; }
+  .event-benefits { gap: 16px; }
+  .event-benefit { padding: 28px 20px; }
+  .event-benefit__head { gap: 16px; }
+  .event-benefit h3 { font-size: 20px; }
+  .event-benefit p { font-size: 16px; }
+}
+@media (max-width: 991px) {
+  .birthday-gift__inner, .event-request__inner { grid-template-columns: 1fr; gap: 32px; }
+  .birthday-gift p { margin-bottom: 24px; }
+  .event-request__intro p { max-width: none; margin-top: 24px; }
+  .event-request__form { max-width: none; }
+  .event-benefits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 575px) {
+  .events-formats__tabs,
+  .events-formats [role='tabpanel'] > .celebration__head,
+  .private-event,
+  .events-formats [role='tabpanel'] > .celebration__ideas,
+  .event-benefits { width: calc(100% - 32px); }
+  .private-event { margin-top: 28px; margin-bottom: 28px; padding: 28px 20px; }
+  .private-event .h2 { font-size: 26px; }
+  .private-event__text { margin: 24px 0 28px; font-size: 16px; }
+  .birthday-gift { padding: 40px 16px; }
+  .event-request { padding: 40px 0; }
+  .event-request__inner { width: calc(100% - 32px); }
+  .birthday-gift .h2 { font-size: 34px; }
+  .birthday-gift p, .event-request__intro p { font-size: 16px; }
+  .event-request__form .field__label { font-size: 16px; }
+  .event-request__row { grid-template-columns: 1fr; gap: 20px; }
+  .event-request__consent { margin: 16px 0; }
+  .event-request__form .btn { width: 100%; }
+  .event-benefits { grid-template-columns: 1fr; padding: 28px 0; }
+  .event-benefit p { margin-top: 24px; }
+}
+
+.event-request__form [data-event-date] {
+  padding-right: 52px;
+  background-image: url('/img/icon/kalendar.svg');
+  background-repeat: no-repeat;
+  background-position: right 18px center;
+  background-size: 24px;
+  cursor: pointer;
+}
+
+.flatpickr-calendar.event-datepicker {
+  border: 1px solid var(--color-sand);
+  border-radius: var(--radius);
+  background: var(--color-cream-warm);
+  color: var(--color-wood);
+  font-family: var(--font-sans);
+  box-shadow: 0 8px 30px rgba(36, 52, 39, 0.2);
+
+  .flatpickr-months .flatpickr-month,
+  .flatpickr-current-month .flatpickr-monthDropdown-months,
+  .flatpickr-weekdays,
+  span.flatpickr-weekday { background: transparent; color: var(--color-wood); }
+  .flatpickr-day { color: var(--color-wood); }
+  .flatpickr-day.flatpickr-disabled,
+  .flatpickr-day.prevMonthDay,
+  .flatpickr-day.nextMonthDay { color: var(--color-review-muted); }
+  .flatpickr-day.today { border-color: var(--color-clay); }
+  .flatpickr-day:hover,
+  .flatpickr-day:focus { background: var(--color-sand); border-color: var(--color-sand); }
+  .flatpickr-day.selected { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-white); }
+}
+
+.author-support {
+  width: calc(100% - 96px);
+  max-width: var(--container);
+  margin: -32px auto 80px;
+  background: var(--color-clay);
+  color: var(--color-white);
+}
+.author-support img { filter: brightness(0) invert(1); }
+@media (max-width: 1399px) {
+  .author-support { width: calc(100% - 48px); margin-top: -16px; margin-bottom: 64px; }
+}
+@media (max-width: 575px) {
+  .author-support { width: calc(100% - 32px); margin-top: 0; margin-bottom: 40px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .events-formats__tabs::before { transition: none; }
+  .flatpickr-calendar.event-datepicker { animation: none; }
+}

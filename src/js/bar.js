@@ -1,5 +1,5 @@
 const bar = document.querySelector('.bar')
-const features = document.querySelector('.features')
+const features = document.querySelector('.booking + .features')
 
 if (bar) {
   const mq = window.matchMedia('(max-width: 575px)')

@@ -1,0 +1,62 @@
+.totems-hero {
+  padding-top: 280px;
+  padding-bottom: 180px;
+}
+
+.totems-hero__bg::after {
+  background: linear-gradient(
+    90deg,
+    rgba(36, 52, 39, 0.65) 0%,
+    rgba(36, 52, 39, 0.35) 45%,
+    rgba(36, 52, 39, 0.65) 100%
+  );
+}
+
+.totems-hero__body {
+  gap: 48px;
+}
+
+.totems-hero__title {
+  max-width: 900px;
+  line-height: 1.2;
+}
+
+.totems-hero__text {
+  max-width: 800px;
+  line-height: 1.25;
+}
+
+.totems-hero__mark {
+  right: max(48px, calc((100% - var(--container)) / 2));
+  width: min(24vw, 370px);
+  transform: translateY(-50%);
+}
+
+@media (max-width: 1399px) {
+  .totems-hero {
+    padding: 200px 24px 140px;
+  }
+
+  .totems-hero__body {
+    gap: 36px;
+  }
+
+  .totems-hero__text {
+    max-width: 660px;
+  }
+}
+
+@media (max-width: 575px) {
+  .totems-hero {
+    padding: 28px 16px 160px;
+  }
+
+  .totems-hero__body {
+    gap: 24px;
+  }
+
+  .totems-hero__text {
+    max-width: none;
+    line-height: 1.4;
+  }
+}
