@@ -931,7 +931,7 @@
         </div>
       </section>
 
-      <section class="story" aria-label="О месте">
+      <section class="story" id="about" aria-label="О месте">
         <div class="story__inner">
           <div class="story__tall reveal reveal--left">
             <img
@@ -1589,7 +1589,7 @@
         </div>
       </section>
 
-      <section class="offers" aria-label="Специальные предложения">
+      <section class="offers" id="offers" aria-label="Специальные предложения">
         <div class="offers__inner">
           <header class="section-head section-head--aside offers__head reveal">
             <h2 class="h2 section-head__title">Специальные предложения</h2>
@@ -1708,7 +1708,7 @@
         </div>
       </section>
 
-      <section class="reviews" aria-labelledby="reviews-title" data-reviews>
+      <section class="reviews" id="reviews" aria-labelledby="reviews-title" data-reviews>
         <div class="reviews__inner reveal">
           <header class="reviews__head"><h2 class="h2" id="reviews-title">Отзывы наших гостей</h2><p>Реальные истории об отдыхе<br />в нашей этно-деревне</p></header>
           <div class="reviews__filter" data-reviews-filter>
@@ -1871,6 +1871,7 @@
         </dialog>
       </section>
     </main>
+    {{> footer}}
 
     <script type="module" src="/src/js/menu.js"></script>
     <script type="module" src="/src/js/bar.js"></script>
