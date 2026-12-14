@@ -14,8 +14,9 @@ if (reduced) {
     },
     {
       root: null,
-      rootMargin: '0px 0px -12% 0px',
-      threshold: 0.15,
+      // Trigger by the top edge, including blocks taller than the viewport.
+      rootMargin: '0px 0px -24% 0px',
+      threshold: 0,
     },
   )
 
