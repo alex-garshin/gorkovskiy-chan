@@ -1,5 +1,5 @@
 .houses {
-  padding: 0 48px 80px;
+  padding: 0 48px var(--section-space);
   background: var(--color-cream);
 }
 
@@ -239,7 +239,7 @@
 
 @media (max-width: 1399px) {
   .houses {
-    padding: 0 24px 64px;
+    padding: 0 24px var(--section-space);
   }
 
   .houses__head {
@@ -306,7 +306,7 @@
 
 @media (max-width: 575px) {
   .houses {
-    padding: 0 16px 40px;
+    padding: 0 16px var(--section-space);
   }
 
   .houses__head {

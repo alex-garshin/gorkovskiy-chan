@@ -1,5 +1,5 @@
 .offers {
-  padding: 80px 48px;
+  padding: var(--section-space) 48px;
   background: var(--color-cream);
   color: var(--color-wood);
 }
@@ -171,7 +171,7 @@
 
 @media (max-width: 1399px) {
   .offers {
-    padding: 64px 24px;
+    padding: var(--section-space) 24px;
   }
 
   .offer {
@@ -202,7 +202,7 @@
 
 @media (max-width: 575px) {
   .offers {
-    padding: 40px 16px;
+    padding: var(--section-space) 16px;
   }
 
   .offers__head {

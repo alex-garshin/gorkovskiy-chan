@@ -1,5 +1,5 @@
 .house-more {
-  padding: 80px 48px;
+  padding: var(--section-space) 48px;
   background: var(--color-cream);
   overflow-x: clip;
 }
@@ -36,7 +36,7 @@
 
 @media (max-width: 1399px) {
   .house-more {
-    padding: 64px 24px;
+    padding: var(--section-space) 24px;
   }
 
   .house-more__title {
@@ -50,7 +50,7 @@
 
 @media (max-width: 575px) {
   .house-more {
-    padding: 40px 16px;
+    padding: var(--section-space) 16px;
   }
 
   .house-more__title {

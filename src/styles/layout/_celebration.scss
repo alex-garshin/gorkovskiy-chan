@@ -1,5 +1,5 @@
 .celebration {
-  padding: 80px 48px;
+  padding: var(--section-space) 48px;
   background: var(--color-cream);
   color: var(--color-wood);
 }
@@ -152,7 +152,7 @@
 }
 
 @media (max-width: 1399px) {
-  .celebration { padding: 64px 24px; }
+  .celebration { padding: var(--section-space) 24px; }
   .celebration__head { gap: 40px; margin-bottom: 48px; }
   .celebration__intro,
   .celebration__eyebrow,
@@ -177,7 +177,7 @@
 }
 
 @media (max-width: 575px) {
-  .celebration { padding: 40px 16px; }
+  .celebration { padding: var(--section-space) 16px; }
   .celebration__head { gap: 16px; margin-bottom: 28px; }
   .celebration__intro,
   .celebration__eyebrow,

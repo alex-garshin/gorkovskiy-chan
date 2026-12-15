@@ -69,7 +69,7 @@
 
   a:hover { background: var(--color-forest-hover); border-color: var(--color-forest-hover); }
 
-  img { width: 24px; height: 24px; object-fit: contain; }
+  img { width: 24px; height: 24px; object-fit: contain; filter: brightness(0) invert(1); }
 }
 
 .contacts__details {

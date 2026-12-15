@@ -1,5 +1,5 @@
 .story {
-  padding: 80px 48px;
+  padding: var(--section-space) 48px;
   background: var(--color-clay-warm);
   color: var(--color-white);
 }
@@ -109,7 +109,7 @@
 
 @media (max-width: 1399px) {
   .story {
-    padding: 64px 24px;
+    padding: var(--section-space) 24px;
   }
 
   .story__heading {
@@ -144,7 +144,7 @@
 
 @media (max-width: 575px) {
   .story {
-    padding: 40px 16px;
+    padding: var(--section-space) 16px;
   }
 
   .story__heading {

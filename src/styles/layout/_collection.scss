@@ -1,5 +1,5 @@
 .collection {
-  padding: 120px 48px 80px;
+  padding: var(--section-space) 48px;
   color: var(--color-wood);
 }
 
@@ -187,7 +187,7 @@
 }
 
 @media (max-width: 1399px) {
-  .collection { padding: 80px 24px 64px; }
+  .collection { padding: var(--section-space) 24px; }
   .collection__intro { gap: 32px; }
   .collection__description { padding-left: 32px; font-size: 18px; }
   .collection-card { padding: 20px; }
@@ -201,7 +201,7 @@
 }
 
 @media (max-width: 575px) {
-  .collection { padding: 48px 16px; }
+  .collection { padding: var(--section-space) 16px; }
   .collection__description { padding-left: 24px; font-size: 16px; }
   .collection__grid { grid-template-columns: 1fr; gap: 16px; }
   .collection-card__head { margin: 20px 0; min-height: 60px; }
