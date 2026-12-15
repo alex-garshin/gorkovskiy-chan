@@ -1,5 +1,5 @@
 // Only photo galleries opt in; card sliders are intentionally excluded.
-const roots = document.querySelectorAll('[data-house-gallery], [data-private-gallery]')
+const roots = document.querySelectorAll('[data-house-gallery], [data-private-gallery], [data-photo-gallery]')
 const dialog = document.querySelector('[data-gallery-lightbox]')
 
 if (dialog && roots.length) {

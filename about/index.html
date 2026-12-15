@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>О нас — Горьковский Чан</title>
+  <meta name="description" content="Горьковский Чан — этнодеревня среди леса: авторские дома, приватные чаны, искусство и отдых рядом с Горьковским морем." />
+  <link rel="stylesheet" href="/src/styles/main.scss" />
+</head>
+<body>
+  {{> page-header}}
+  <main class="page page--about">
+    <section class="house-hero about-hero" aria-labelledby="about-title">
+      <div class="house-hero__bg" aria-hidden="true"><img src="/img/about-us-bg-hero.png" alt="" fetchpriority="high" /></div>
+      <img class="house-hero__mark" src="/img/bg/logo.svg" alt="" aria-hidden="true" />
+      <div class="house-hero__body">
+        <img class="house-hero__logo" src="/img/bg/logo.svg" alt="Горьковский Чан" />
+        <h1 class="h1 house-hero__title" id="about-title">Горьковский Чан — место,<br />где можно быть собой</h1>
+        <p class="about-hero__text">Этнодеревня в окружении природы, где культуры разных народов, авторская архитектура и бережное отношение к окружающему миру объединены общей философией отдыха.</p>
+      </div>
+    </section>
+    <div class="booking reveal" aria-hidden="true"><div class="booking__box"></div></div>
+    <section class="about-section" aria-labelledby="about-love">
+      <div class="about__inner">
+        <h2 class="h2 reveal" id="about-love">Место, созданное с любовью и смыслом</h2>
+        <p class="about__copy reveal">Мы по-настоящему любим это место и относимся к нему с большим трепетом. Нам хочется, чтобы каждый, кто приезжает к нам в гости, мог хотя бы на несколько дней замедлиться, отдохнуть душой и телом и почувствовать то спокойствие, которое мы сами однажды нашли здесь.</p>
+<div class="house-gallery__slider about__gallery reveal" data-photo-gallery><div class="swiper"><div class="swiper-wrapper"><div class="swiper-slide"><div class="house-gallery__media"><img src="/img/totems/totems-head.png" alt="Искусство и символы этнодеревни" loading="lazy" /></div></div><div class="swiper-slide"><div class="house-gallery__media"><img src="/img/houses/cat.png" alt="Авторские детали Горьковского Чана" loading="lazy" /></div></div><div class="swiper-slide"><div class="house-gallery__media"><img src="/img/about-us-bg-hero.png" alt="Прогулка по территории" loading="lazy" /></div></div></div></div><button class="slider-nav slider-nav--prev" type="button" data-house-gallery-prev aria-label="Предыдущие фотографии"><svg class="slider-nav-icon" viewBox="0 0 18 30" fill="none" aria-hidden="true"><path d="M15 2 2 15l13 13" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg></button><button class="slider-nav slider-nav--next" type="button" data-house-gallery-next aria-label="Следующие фотографии"><svg class="slider-nav-icon" viewBox="0 0 18 30" fill="none" aria-hidden="true"><path d="M2 2l13 13L2 28" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg></button></div>
+        <p class="about__copy reveal">Мы создаём пространство, в котором можно побыть наедине с собой, своими мыслями и близкими людьми, не отвлекаясь на суету окружающего мира.</p>
+      </div>
+    </section>
+    {{> founder-quote}}
+    <section class="about-section" aria-labelledby="about-art"><div class="about__inner">
+      <h2 class="h2 reveal" id="about-art">Пространство, которое хочется исследовать</h2>
+      <p class="about__copy reveal">Каждая деталь Горьковского чана имеет свой смысл. Мы собираем предметы с историей, привозим их из разных уголков мира, приглашаем мастеров и художников, чтобы наполнить пространство самобытными произведениями искусства.</p>
+<div class="about__cards reveal-stagger"><article class="activity about__card reveal"><div class="activity__media"><img src="/img/totems/totems-head.png" alt="Около 150 арт-объектов" loading="lazy" /></div><h3 class="h3">Около 150 арт-объектов</h3><p>Тотемы, картины, скульптуры и уникальные предметы искусства, за каждым из которых скрывается своя история.</p></article><article class="activity about__card reveal"><div class="activity__media"><img src="/img/bg/pashalki.png" alt="9 пасхалок в каждом доме" loading="lazy" /></div><h3 class="h3">9 пасхалок в каждом доме</h3><p>Найдите все девять спрятанных табличек и загадайте желание. По нашей доброй легенде, именно здесь они сбываются.</p></article></div>
+      <p class="about__copy reveal">Сегодня наша этнодеревня напоминает музей под открытым небом, где можно познакомиться с культурой разных народов, древними легендами, мифологией и символикой.</p>
+      <a class="btn btn-or reveal" href="/totems/">Исследовать тотемы и картины</a>
+    </div></section>
+    <section class="about-section about-section--sand" aria-labelledby="about-homes"><div class="about__inner">
+      <header class="section-head about__head reveal"><h2 class="h2" id="about-homes">У каждого дома<br />свой характер</h2><p class="section-head__aside">Каждый дом Горьковского чана имеет собственное название, характер и неповторимый авторский интерьер, вдохновлённый культурой народов Северной и Южной Америки.</p></header>
+<div class="house-gallery__slider about__gallery reveal" data-photo-gallery><div class="swiper"><div class="swiper-wrapper"><div class="swiper-slide"><div class="house-gallery__media"><img src="/img/houses/diner.png" alt="Интерьер этно-дома" loading="lazy" /></div></div><div class="swiper-slide"><div class="house-gallery__media"><img src="/img/houses/XXXL-2.png" alt="Детали авторского интерьера" loading="lazy" /></div></div><div class="swiper-slide"><div class="house-gallery__media"><img src="/img/houses/XXXL-3.png" alt="Уютная обстановка дома" loading="lazy" /></div></div></div></div><button class="slider-nav slider-nav--prev" type="button" data-house-gallery-prev aria-label="Предыдущие фотографии"><svg class="slider-nav-icon" viewBox="0 0 18 30" fill="none" aria-hidden="true"><path d="M15 2 2 15l13 13" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg></button><button class="slider-nav slider-nav--next" type="button" data-house-gallery-next aria-label="Следующие фотографии"><svg class="slider-nav-icon" viewBox="0 0 18 30" fill="none" aria-hidden="true"><path d="M2 2l13 13L2 28" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg></button></div>
+      <p class="about__copy reveal">Территория каждого дома обособлена, чтобы гости чувствовали себя свободно и уединённо. При этом все локации объединяет общая идея: уют, аутентичность и сопричастность к природе.</p>
+      <a class="btn btn-gr reveal" href="/#houses">Познакомиться с нашими домами</a>
+    </div></section>
+    <section class="about-section" aria-labelledby="about-freedom"><div class="about__inner">
+      <header class="section-head about__head reveal"><h2 class="h2" id="about-freedom">Свобода быть в своём ритме</h2><p class="section-head__aside">Мы продумали пространство так, чтобы ничто не отвлекало вас от отдыха, а время, проведённое здесь, принадлежало только вам.</p></header>
+<div class="about__benefits reveal-stagger"><article class="feature reveal"><div class="feature__top"><svg class="feature__icon" aria-hidden="true" width="32" height="29" viewBox="0 0 32 29" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.731 28.0202V4.05477L15.7266 1.05908L18.7223 4.05477V28.0202H12.731Z" stroke="currentColor" stroke-width="1.49784" stroke-linecap="round"/>
+<path d="M0.749023 28.0202V4.05477L3.74471 1.05908L6.7404 4.05477V28.0202H0.749023Z" stroke="currentColor" stroke-width="1.49784" stroke-linecap="round"/>
+<path d="M24.7134 28.0202V4.05477L27.7091 1.05908L30.7048 4.05477V28.0202H24.7134Z" stroke="currentColor" stroke-width="1.49784" stroke-linecap="round"/>
+<path d="M12.7311 8.54785H6.73975V23.5262H12.7311V8.54785Z" stroke="currentColor" stroke-width="1.49784" stroke-linecap="round"/>
+<path d="M24.7135 8.54785H18.7222V23.5262H24.7135V8.54785Z" stroke="currentColor" stroke-width="1.49784" stroke-linecap="round"/>
+</svg>
+<h3 class="feature__title">Приватность</h3></div><p class="feature__text">Собственная огороженная территория у каждого дома, где отдыхаете только вы и ваши близкие.</p></article><article class="feature reveal"><div class="feature__top"><svg class="feature__icon" aria-hidden="true" width="53" height="54" viewBox="0 0 53 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.1488 42.75C12.7582 42.75 13.2529 42.246 13.2529 41.625V31.5H39.7507V41.625C39.7507 42.246 40.2453 42.75 40.8547 42.75C41.4642 42.75 41.9588 42.246 41.9588 41.625V10.125C41.9588 5.7825 45.4256 2.25 49.6873 2.25C50.2968 2.25 50.7914 1.746 50.7914 1.125C50.7914 0.504 50.2968 0 49.6873 0C44.2089 0 39.7507 4.54275 39.7507 10.125V15.75H13.2529V10.125C13.2529 5.7825 16.7197 2.25 20.9814 2.25C21.5908 2.25 22.0855 1.746 22.0855 1.125C22.0855 0.504 21.5908 0 20.9814 0C15.503 0 11.0447 4.54275 11.0447 10.125V41.625C11.0447 42.246 11.5393 42.75 12.1488 42.75ZM39.7507 18V29.25H13.2529V18H39.7507ZM52.6153 52.002C51.1447 53.289 49.2501 54 47.2782 54C44.5423 54 41.9036 52.6635 40.3513 50.6385C38.7989 52.6635 36.1624 54 33.4243 54C30.6862 54 28.0519 52.6635 26.4995 50.6385C24.9472 52.6635 22.3107 54 19.5726 54C16.8345 54 14.2002 52.6635 12.6478 50.6385C11.0955 52.6635 8.45898 54 5.72087 54C3.749 54 1.85441 53.2912 0.38378 52.002C-0.0777233 51.597 -0.130719 50.8882 0.266748 50.4157C0.666423 49.9455 1.36199 49.8937 1.82349 50.2965C2.89224 51.2325 4.27675 51.75 5.72087 51.75C8.29999 51.75 10.8327 50.13 11.6122 47.9835C11.9324 47.0993 13.3633 47.0993 13.6835 47.9835C14.4629 50.13 16.9935 51.75 19.5726 51.75C22.1517 51.75 24.6845 50.13 25.4639 47.9835C25.7841 47.0993 27.215 47.0993 27.5352 47.9835C28.3146 50.13 30.8452 51.75 33.4243 51.75C36.0034 51.75 38.5362 50.13 39.3156 47.9835C39.6358 47.0993 41.0667 47.0993 41.3869 47.9835C42.1664 50.13 44.6991 51.75 47.2782 51.75C48.7202 51.75 50.1047 51.2347 51.1756 50.2965C51.6415 49.8915 52.3371 49.9455 52.7324 50.4157C53.132 50.8882 53.0768 51.597 52.6153 52.002Z" fill="currentColor"/>
+</svg>
+<h3 class="feature__title">Чан без ограничений</h3></div><p class="feature__text">Подготовленный к вашему приезду чан, которым можно пользоваться на протяжении всего проживания.</p></article><article class="feature reveal"><div class="feature__top"><svg class="feature__icon" aria-hidden="true" width="26" height="32" viewBox="0 0 26 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M3.74345 21.7188C3.74345 21.7188 2.24561 19.4721 2.24561 15.7275C2.24561 9.73608 4.49237 8.23824 4.49237 8.23824C5.99021 11.2339 7.48806 11.2339 7.48806 11.2339C7.48806 3.74471 12.7305 0.749023 12.7305 0.749023C12.7305 0.749023 17.973 3.74471 17.973 11.2339C17.973 11.2339 19.4708 11.2339 20.9686 8.23824C20.9686 8.23824 23.2154 9.73608 23.2154 15.7275C23.2154 19.4721 21.7176 21.7188 21.7176 21.7188" stroke="currentColor" stroke-width="1.49784" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24.7145 26.2122H0.749023V30.7057H24.7145V26.2122Z" stroke="currentColor" stroke-width="1.49784" stroke-linejoin="round"/>
+<path d="M16.4751 21.719C16.4751 17.2254 12.7304 14.2297 12.7304 14.2297C12.7304 14.2297 8.98584 17.2254 8.98584 21.719" stroke="currentColor" stroke-width="1.49784" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<h3 class="feature__title">Уют на природе</h3></div><p class="feature__text">Собственная зона очага, мангальная зона, качели и места для отдыха на свежем воздухе.</p></article><article class="feature reveal"><div class="feature__top"><svg class="feature__icon" aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M20.25 0.75L21.0581 4.33736C21.7436 7.38023 24.1197 9.75647 27.1626 10.4419L30.75 11.25L27.1626 12.0581C24.1197 12.7435 21.7436 15.1197 21.0581 18.1626L20.25 21.75L19.4419 18.1626C18.7564 15.1197 16.3803 12.7435 13.3374 12.0581L9.75 11.25L13.3374 10.4419C16.3801 9.75647 18.7564 7.38023 19.4419 4.33737L20.25 0.75Z" stroke-width="1.5" stroke-linejoin="round" stroke="currentColor"/>
+<path d="M8.25 15.75L8.82721 18.3124C9.31681 20.4858 11.0141 22.1832 13.1876 22.6728L15.75 23.25L13.1876 23.8272C11.0141 24.3168 9.31681 26.0141 8.82721 28.1876L8.25 30.75L7.67279 28.1876C7.18319 26.0141 5.48588 24.3168 3.31241 23.8272L0.75 23.25L3.31241 22.6728C5.48588 22.1832 7.18319 20.4859 7.67279 18.3124L8.25 15.75Z" stroke-width="1.5" stroke-linejoin="round" stroke="currentColor"/>
+</svg>
+<h3 class="feature__title">Тишина</h3></div><p class="feature__text">Режим тишины и уважительное отношение к личному пространству каждого гостя.</p></article><article class="feature reveal"><div class="feature__top"><svg class="feature__icon" aria-hidden="true" width="58" height="53" viewBox="0 0 58 53" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M1.5 20.9847L26.5459 2.3049C27.2447 1.78357 28.1093 1.5 29 1.5C29.8907 1.5 30.7553 1.78357 31.4541 2.3049L41.375 9.70406V5.39693C41.375 3.96213 42.6062 2.79898 44.125 2.79898H46.875C48.3938 2.79898 49.625 3.96211 49.625 5.39693V15.8571L56.5 20.9847" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50.998 24.8816V35.2734C50.998 42.6215 50.998 46.2955 48.5816 48.5783C46.1652 50.8611 42.2761 50.8611 34.498 50.8611H23.498C15.7199 50.8611 11.8308 50.8611 9.41442 48.5783C6.99805 46.2955 6.99805 42.6215 6.99805 35.2734V24.8816" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M37.25 35.2733C35.0514 36.8903 32.163 37.8713 29 37.8713C25.8369 37.8713 22.9487 36.8903 20.75 35.2733" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<h3 class="feature__title">Комфорт</h3></div><p class="feature__text">Полностью оборудованные дома для комфортного отдыха в любое время года.</p></article><article class="feature reveal"><div class="feature__top"><svg class="feature__icon" aria-hidden="true" width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M27.9531 0.390625L25.922 5.8797C23.2586 13.0772 21.9269 16.6761 19.3016 19.3017C16.6762 21.9268 13.0774 23.2584 5.8797 25.9222L0.390625 27.9531L5.8797 29.9841C13.0774 32.6478 16.6762 33.9795 19.3016 36.6046C21.9269 39.2301 23.2586 42.829 25.922 50.0264L27.9531 55.5156L29.9841 50.0264C32.6478 42.829 33.9795 39.2301 36.6046 36.6046C39.2301 33.9795 42.829 32.6478 50.0264 29.9841L55.5156 27.9531L50.0264 25.9222C42.829 23.2584 39.2301 21.9268 36.6046 19.3017C33.9795 16.6761 32.6478 13.0772 29.9841 5.8797L27.9531 0.390625Z" stroke="white" stroke-width="2.25" stroke-linejoin="bevel"/>
+</svg>
+<h3 class="feature__title">Забота</h3></div><p class="feature__text">Администратор круглосуточно находится на территории и готов помочь при необходимости.</p></article></div>
+      <p class="about__copy reveal">Для нас особенно ценно, что Горьковский чан становится частью личных историй наших гостей. Здесь отмечают важные события, проводят семейные выходные, встречаются с друзьями и возвращаются вновь, чтобы побыть в уже знакомом и любимом месте.</p>
+<div class="house-gallery__slider about__gallery reveal" data-photo-gallery><div class="swiper"><div class="swiper-wrapper"><div class="swiper-slide"><div class="house-gallery__media"><img src="/img/bg/par.jpg" alt="Отдых в горячем чане" loading="lazy" /></div></div><div class="swiper-slide"><div class="house-gallery__media"><img src="/img/dr.png" alt="Праздники с близкими" loading="lazy" /></div></div><div class="swiper-slide"><div class="house-gallery__media"><img src="/img/vashi-idei.jpg" alt="Время для себя на природе" loading="lazy" /></div></div></div></div><button class="slider-nav slider-nav--prev" type="button" data-house-gallery-prev aria-label="Предыдущие фотографии"><svg class="slider-nav-icon" viewBox="0 0 18 30" fill="none" aria-hidden="true"><path d="M15 2 2 15l13 13" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg></button><button class="slider-nav slider-nav--next" type="button" data-house-gallery-next aria-label="Следующие фотографии"><svg class="slider-nav-icon" viewBox="0 0 18 30" fill="none" aria-hidden="true"><path d="M2 2l13 13L2 28" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /></svg></button></div>
+    </div></section>
+    <section class="quote about-stat" aria-label="Наши постоянные гости">
+      <div class="quote__bg" aria-hidden="true"><img src="/img/70%25.png" alt="" loading="lazy" /></div>
+      <div class="quote__inner reveal"><strong class="about-stat__number">70%</strong><p>наших бронирований приходится на постоянных гостей<br />и тех, кто приезжает по рекомендациям.</p></div>
+    </section>
+    {{> reviews}}
+    <section class="about-section" aria-labelledby="about-nature"><div class="about__inner">
+      <h2 class="h2 reveal" id="about-nature">В окружении удивительной природы</h2>
+      <p class="about__copy reveal">В пяти минутах от Горьковского чана находится Горьковское море с высоким берегом, живописными панорамами и оборудованным спуском к воде. Рядом раскинулся хвойный лес, где можно гулять в любое время года.</p>
+<div class="about__cards reveal-stagger"><article class="activity about__card reveal"><div class="activity__media"><img src="/img/gore-more.png" alt="Горьковское море" loading="lazy" /></div><h3 class="h3">Горьковское море</h3></article><article class="activity about__card reveal"><div class="activity__media"><img src="/img/hvoiniy-les.png" alt="Хвойный лес" loading="lazy" /></div><h3 class="h3">Хвойный лес</h3></article></div>
+      <aside class="about__cosmos reveal"><svg class="about__cosmos-icon" aria-hidden="true" width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M27.9531 0.390625L25.922 5.8797C23.2586 13.0772 21.9269 16.6761 19.3016 19.3017C16.6762 21.9268 13.0774 23.2584 5.8797 25.9222L0.390625 27.9531L5.8797 29.9841C13.0774 32.6478 16.6762 33.9795 19.3016 36.6046C21.9269 39.2301 23.2586 42.829 25.922 50.0264L27.9531 55.5156L29.9841 50.0264C32.6478 42.829 33.9795 39.2301 36.6046 36.6046C39.2301 33.9795 42.829 32.6478 50.0264 29.9841L55.5156 27.9531L50.0264 25.9222C42.829 23.2584 39.2301 21.9268 36.6046 19.3017C33.9795 16.6761 32.6478 13.0772 29.9841 5.8797L27.9531 0.390625Z" stroke="currentColor" stroke-width="2.25" stroke-linejoin="bevel"/>
+</svg>
+<div><h3>Здесь природа хранит память о космосе</h3><p>Горьковский чан расположен в пределах Пучеж-Катунского кратера, одного из крупнейших метеоритных кратеров Европы, образовавшегося около 195 миллионов лет назад. Его диаметр составляет порядка 80 километров.</p></div></aside>
+    </div></section>
+    <section class="about-section" aria-labelledby="about-tour-title">
+      <div class="about__inner">
+        <h2 class="h2 reveal" id="about-tour-title">3D-тур</h2>
+        <div class="about__tour">
+          <iframe src="https://gorkovskiy-chan.netlify.app/" title="3D-тур по Горьковскому Чану" width="1600" height="900" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+    <section class="about-section about-section--sand" aria-labelledby="about-visit"><div class="about__inner about__invite">
+      <figure class="about__founder reveal"><img src="/img/founder-gor-chan.png" alt="Павел Васильев, основатель Горьковского Чана" loading="lazy" /><figcaption>Павел Васильев — основатель<br />Горьковского Чана</figcaption></figure>
+      <div class="about__invitation reveal"><h2 class="h2" id="about-visit">Приезжайте<br />за своей историей</h2><p>У каждого свой повод приехать в Горьковский чан: провести время с близкими, отметить важное событие, побыть вдвоём или подарить себе несколько дней тишины.</p><p>А мы уже подготовили для вас место, в котором можно почувствовать себя по-настоящему свободно.</p><a class="btn btn-gr" href="/#houses">Выбрать свой дом</a></div>
+    </div></section>
+  </main>
+  {{> footer}}
+  {{> gallery-lightbox}}
+  <script type="module" src="/src/js/menu.js"></script>
+  <script type="module" src="/src/js/bar.js"></script>
+  <script type="module" src="/src/js/reveal.js"></script>
+  <script type="module" src="/src/js/house-gallery.js"></script>
+  <script type="module" src="/src/js/reviews.js"></script>
+</body>
+</html>
