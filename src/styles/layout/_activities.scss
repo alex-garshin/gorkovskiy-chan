@@ -1,5 +1,5 @@
 .activities {
-  padding: 80px 48px;
+  padding: var(--section-space) 48px;
   background: var(--color-cream);
   overflow-x: clip;
   color: var(--color-wood);
@@ -148,30 +148,6 @@
   padding: 0;
 }
 
-.paid__tag {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin: 0;
-  font-family: var(--font-sans);
-  font-size: 18px;
-  font-weight: 400;
-  line-height: 1.2;
-  color: var(--color-beige);
-}
-
-.paid__tag::before {
-  content: '';
-  width: 14px;
-  height: 14px;
-  border-radius: 50%;
-  background: var(--color-glow);
-  box-shadow:
-    0 0 5px 1px var(--color-glow),
-    0 0 12px 3px rgba(220, 194, 163, 0.5);
-  flex-shrink: 0;
-}
-
 .paid__name {
   margin: 0;
   font-size: 50px;
@@ -187,7 +163,7 @@
 
 @media (max-width: 1399px) {
   .activities {
-    padding: 64px 24px;
+    padding: var(--section-space) 24px;
   }
 
   .activity {
@@ -223,7 +199,7 @@
 
 @media (max-width: 575px) {
   .activities {
-    padding: 40px 16px;
+    padding: var(--section-space) 16px;
   }
 
   .activities__head {
@@ -275,7 +251,6 @@
     font-size: 28px;
   }
 
-  .paid__tag,
   .paid__text {
     font-size: 14px;
   }

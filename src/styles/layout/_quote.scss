@@ -3,7 +3,7 @@
   display: flex;
   align-items: center;
   min-height: 400px;
-  padding: 80px 48px;
+  padding: var(--section-space) 48px;
   color: var(--color-white);
   overflow: hidden;
 }
@@ -87,7 +87,7 @@
 @media (max-width: 1399px) {
   .quote {
     min-height: 400px;
-    padding: 64px 24px;
+    padding: var(--section-space) 24px;
   }
 
   .quote__text {
@@ -119,7 +119,7 @@
 @media (max-width: 575px) {
   .quote {
     min-height: 0;
-    padding: 40px 16px;
+    padding: var(--section-space) 16px;
   }
 
   .quote__inner {

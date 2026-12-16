@@ -3,7 +3,7 @@
   display: flex;
   align-items: center;
   min-height: 520px;
-  padding: 80px 48px;
+  padding: var(--section-space) 48px;
   color: var(--color-white);
   overflow: hidden;
 }
@@ -93,7 +93,7 @@
 @media (max-width: 1399px) {
   .banya {
     min-height: 420px;
-    padding: 64px 24px;
+    padding: var(--section-space) 24px;
   }
 
   .banya__title {
@@ -118,7 +118,7 @@
   .banya {
     align-items: stretch;
     min-height: 0;
-    padding: 40px 16px;
+    padding: var(--section-space) 16px;
   }
 
   .banya__bg::after {

@@ -1,3 +1,4 @@
+import './gallery-lightbox.js'
 import Swiper from 'swiper'
 import { Navigation, A11y } from 'swiper/modules'
 import 'swiper/css'

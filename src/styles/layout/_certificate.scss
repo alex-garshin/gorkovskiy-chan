@@ -1,5 +1,5 @@
 .certificate {
-  padding: 80px 48px;
+  padding: var(--section-space) 48px;
   background: var(--color-cream);
   color: var(--color-wood);
 }
@@ -17,7 +17,6 @@
   position: relative;
   overflow: hidden;
   border-radius: 20px;
-  min-height: 720px;
   color: var(--color-white);
 }
 
@@ -86,11 +85,7 @@
 
 @media (max-width: 1399px) {
   .certificate {
-    padding: 64px 24px;
-  }
-
-  .certificate__card {
-    min-height: 640px;
+    padding: var(--section-space) 24px;
   }
 
   .certificate__form {
@@ -105,7 +100,7 @@
 
 @media (max-width: 575px) {
   .certificate {
-    padding: 40px 16px;
+    padding: var(--section-space) 16px;
   }
 
   .certificate__head {
@@ -130,7 +125,7 @@
   .certificate__form {
     max-width: none;
     gap: 22px;
-    padding: 28px 20px 220px;
+    padding: 28px 20px;
   }
 
   .certificate__form-title {

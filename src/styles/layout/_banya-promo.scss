@@ -3,7 +3,7 @@
   display: flex;
   align-items: center;
   height: 680px;
-  margin-bottom: 80px;
+  margin-bottom: var(--section-space);
   padding: 0 48px;
   color: var(--color-white);
   overflow: hidden;
@@ -82,7 +82,7 @@
 
 @media (max-width: 1399px) {
   .banya-promo {
-    margin-bottom: 64px;
+    margin-bottom: var(--section-space);
     padding: 0 24px;
   }
 
@@ -104,7 +104,7 @@
     height: auto;
     min-height: 420px;
     align-items: flex-end;
-    margin-bottom: 40px;
+    margin-bottom: var(--section-space);
     padding: 28px 16px 40px;
   }
 

@@ -1,10 +1,9 @@
+import './gallery-lightbox.js'
 import Swiper from 'swiper'
 import { Navigation } from 'swiper/modules'
 import 'swiper/css'
 
-const root = document.querySelector('[data-house-gallery]')
-
-if (root) {
+document.querySelectorAll('[data-house-gallery], [data-photo-gallery]').forEach((root) => {
   new Swiper(root.querySelector('.swiper'), {
     modules: [Navigation],
     slidesPerView: 1,
@@ -28,4 +27,4 @@ if (root) {
       },
     },
   })
-}
+})

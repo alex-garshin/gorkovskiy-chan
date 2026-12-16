@@ -173,3 +173,12 @@ body {
     font-size: 24px;
   }
 }
+
+/* Vertical spacing for major content sections. */
+:root { --section-space: 56px; }
+@media (max-width: 1399px) {
+  :root { --section-space: 40px; }
+}
+@media (max-width: 575px) {
+  :root { --section-space: 24px; }
+}

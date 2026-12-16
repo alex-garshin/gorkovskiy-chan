@@ -16,7 +16,7 @@
   width: min(22vw, 370px);
 }
 
-.events-formats { padding-top: 64px; }
+.events-formats { padding-top: var(--section-space); }
 .events-formats__tabs { max-width: 1060px; margin: 0 auto 64px; }
 .events-formats__tabs .btn { height: auto; min-height: 76px; padding: 16px 20px; font-size: 30px; line-height: 1.2; }
 .events-formats__tabs.is-author::before { transform: translateX(100%); }
@@ -42,7 +42,7 @@
   .events-hero__body { gap: 24px; }
   .events-hero__title { font-size: 36px; }
   .events-hero__text { font-size: 16px; }
-  .events-formats { padding-top: 40px; }
+  .events-formats { padding-top: var(--section-space); }
   .events-formats__tabs { margin-bottom: 36px; }
   .events-formats__tabs .btn { min-height: 64px; font-size: 16px; }
 }
@@ -67,8 +67,8 @@
 .events-formats__tabs { max-width: 1060px; }
 .events-formats [role='tabpanel'][hidden] { display: none; }
 .private-event {
-  margin-top: 64px;
-  margin-bottom: 64px;
+  margin-top: var(--section-space);
+  margin-bottom: var(--section-space);
   padding: 70px;
   overflow: hidden;
   border-radius: var(--radius);
@@ -135,7 +135,7 @@
   .private-event,
   .events-formats [role='tabpanel'] > .celebration__ideas,
   .event-benefits { width: calc(100% - 48px); }
-  .private-event { margin-top: 48px; margin-bottom: 48px; padding: 48px; }
+  .private-event { margin-top: var(--section-space); margin-bottom: var(--section-space); padding: 48px; }
   .private-event__text { margin: 32px 0 40px; font-size: 20px; }
   .birthday-gift { padding: 64px 24px; }
   .event-request { padding: 64px 0; }
@@ -163,7 +163,7 @@
   .private-event,
   .events-formats [role='tabpanel'] > .celebration__ideas,
   .event-benefits { width: calc(100% - 32px); }
-  .private-event { margin-top: 28px; margin-bottom: 28px; padding: 28px 20px; }
+  .private-event { margin-top: var(--section-space); margin-bottom: var(--section-space); padding: 28px 20px; }
   .private-event .h2 { font-size: 26px; }
   .private-event__text { margin: 24px 0 28px; font-size: 16px; }
   .birthday-gift { padding: 40px 16px; }

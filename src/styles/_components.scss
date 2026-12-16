@@ -268,12 +268,17 @@
   color: var(--color-white);
 }
 
-.btn--icon {
+.btn.btn--icon {
+  display: inline-grid;
+  place-items: center;
   width: 60px;
+  height: 60px;
+  min-width: 60px;
   padding: 0;
   border-radius: 50%;
-  flex-shrink: 0;
+  flex: 0 0 60px;
 }
+.btn--icon img { flex-shrink: 0; }
 
 .btn:has(.btn__icon) { gap: 12px; }
 .btn__icon {
@@ -795,4 +800,31 @@
     transform: none;
     transition: none;
   }
+}
+
+.gallery-photo { cursor: zoom-in; }
+.gallery-photo:focus-visible { outline: 2px solid var(--color-accent); outline-offset: -4px; }
+
+/* Shared label with a glowing dot: fixed sizes on every screen. */
+.dot-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--color-beige);
+}
+.dot-label::before {
+  content: '';
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  border-radius: 50%;
+  background: var(--color-glow);
+  box-shadow:
+    0 0 5px 1px var(--color-glow),
+    0 0 12px 3px color-mix(in srgb, var(--color-glow) 50%, transparent);
 }

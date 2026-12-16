@@ -1,5 +1,5 @@
 .house-faq {
-  padding: 80px 48px;
+  padding: var(--section-space) 48px;
   background: var(--color-cream);
 }
 
@@ -99,7 +99,7 @@
 
 @media (max-width: 1399px) {
   .house-faq {
-    padding: 64px 24px;
+    padding: var(--section-space) 24px;
   }
 
   .house-faq__title {
@@ -124,7 +124,7 @@
 
 @media (max-width: 575px) {
   .house-faq {
-    padding: 40px 16px calc(var(--bar-h) + 40px);
+    padding: var(--section-space) 16px;
   }
 
   .house-faq__title {

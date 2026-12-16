@@ -1,5 +1,5 @@
 .house-info {
-  padding: 0 48px 100px;
+  padding: 0 48px var(--section-space);
   background: var(--color-cream);
 }
 
@@ -84,7 +84,7 @@
 
 @media (max-width: 1399px) {
   .house-info {
-    padding: 0 24px 80px;
+    padding: 0 24px var(--section-space);
   }
 
   .house-info__inner {
@@ -116,7 +116,7 @@
 
 @media (max-width: 575px) {
   .house-info {
-    padding: 0 16px 40px;
+    padding: 0 16px var(--section-space);
   }
 
   .house-info__checkin {

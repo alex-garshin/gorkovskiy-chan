@@ -1,5 +1,5 @@
 .reviews {
-  padding: 80px 48px;
+  padding: var(--section-space) 48px;
   color: var(--color-wood);
   background: var(--color-cream);
   &__inner { max-width: var(--container); margin: 0 auto; }
@@ -9,7 +9,19 @@
   &__filter-toggle { position: relative; width: 100%; padding: 22px 50px 22px 28px; border: 0; border-radius: 15px; background: var(--color-review-card); color: inherit; font: inherit; text-align: left; cursor: pointer; outline: none; }
   &__filter-toggle::after { content: ''; position: absolute; right: 24px; top: 50%; border: 6px solid transparent; border-top-color: var(--color-star); pointer-events: none; }
   &__filter-toggle[aria-expanded="true"]::after { transform: translateY(-6px) rotate(180deg); }
-  &__filter-list { position: absolute; top: 0; left: 0; z-index: 10; width: 100%; padding: 80px 16px 20px; border-radius: 15px; background: white; max-height: 560px; overflow-y: auto; box-shadow: 0 8px 24px rgb(61 38 22 / 8%); }
+  &__filter-list { position: absolute; top: 0; left: 0; z-index: 10; width: 100%; padding: 80px 8px 16px 16px; border-radius: var(--radius); background: var(--color-white); overflow: hidden; box-shadow: 0 8px 24px rgb(61 38 22 / 8%); }
+  &__filter-options {
+    max-height: min(464px, 55dvh);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-brown) transparent;
+    padding: 2px 8px 2px 0;
+  }
+  &__filter-options::-webkit-scrollbar { width: 6px; }
+  &__filter-options::-webkit-scrollbar-track { background: transparent; }
+  &__filter-options::-webkit-scrollbar-thumb { background: var(--color-brown); border-radius: var(--radius); }
+  &__filter-options::-webkit-scrollbar-button { display: none; width: 0; height: 0; }
   &__filter-toggle { z-index: 11; }
   &__filter-list button { width: 100%; padding: 6px 12px; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
   &__filter-list button:hover, &__filter-list button[aria-pressed="true"] { background: var(--color-review-card); border-radius: 6px; }
@@ -55,7 +67,7 @@
   .review-card__meta { font-size: 17px; }
 }
 @media (max-width: 1399px) {
-  .reviews { padding: 64px 24px; }
+  .reviews { padding: var(--section-space) 24px; }
   .reviews__head { gap: 40px; }
   .reviews__slider > .slider-nav--prev { left: -16px; }
   .reviews__slider > .slider-nav--next { right: -16px; }
@@ -63,7 +75,7 @@
   .review-dialog__content .review-card__heading { flex-wrap: wrap; gap: 12px; }
 }
 @media (max-width: 575px) {
-  .reviews { padding: 40px 16px calc(var(--bar-h) + 24px); }
+  .reviews { padding: var(--section-space) 16px; }
   .reviews__head { align-items: flex-start; flex-direction: column; gap: 16px; margin-bottom: 24px; }
   .reviews__head p { font-size: 16px; }
   .reviews__filter { width: 100%; margin-bottom: 24px; }
