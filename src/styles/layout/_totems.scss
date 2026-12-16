@@ -26,12 +26,6 @@
   line-height: 1.25;
 }
 
-.totems-hero__mark {
-  right: max(48px, calc((100% - var(--container)) / 2));
-  width: min(24vw, 370px);
-  transform: translateY(-50%);
-}
-
 @media (max-width: 1399px) {
   .totems-hero {
     padding: 200px 24px 140px;

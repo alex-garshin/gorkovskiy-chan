@@ -43,18 +43,6 @@
   );
 }
 
-.house-hero__mark {
-  position: absolute;
-  top: 50%;
-  right: 4%;
-  z-index: 1;
-  width: min(32vw, 400px);
-  height: auto;
-  transform: translateY(-42%);
-  opacity: 0.95;
-  pointer-events: none;
-}
-
 .house-hero__body {
   position: relative;
   z-index: 2;
@@ -162,12 +150,7 @@
     font-size: 22px;
   }
 
-  .house-hero__mark {
-    width: min(34vw, 300px);
-    right: 3%;
-  }
-
-  .house-hero__tags {
+.house-hero__tags {
     flex-wrap: wrap;
   }
 
@@ -176,11 +159,7 @@
   }
 }
 
-@media (max-width: 1199px) {
-  .house-hero__mark {
-    display: none;
-  }
-}
+
 
 @media (max-width: 575px) {
   .house-hero {
@@ -188,11 +167,7 @@
     padding: 28px 16px 160px;
   }
 
-  .house-hero__mark {
-    display: none;
-  }
-
-  .house-hero__logo {
+.house-hero__logo {
     display: block;
     width: 148px;
     height: auto;

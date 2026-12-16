@@ -1,0 +1,40 @@
+// Text and logo share the content boundaries and the same vertical center.
+.hero-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(280px, 24vw, 375px);
+  align-items: center;
+  gap: 64px;
+  width: 100%;
+}
+.hero-intro__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 28px;
+  min-width: 0;
+}
+.hero-intro > .hero__mark,
+.hero-intro > .house-hero__mark {
+  display: block;
+  position: static;
+  width: 100%;
+  max-width: 375px;
+  margin-top: -100px;
+  height: auto;
+  justify-self: end;
+  pointer-events: none;
+}
+.hero__content { max-width: none; }
+.hero-intro .hero__subtitle { margin: 0; }
+@media (max-width: 1399px) {
+  .hero-intro { gap: 40px; }
+  .hero-intro__copy { gap: 22px; }
+}
+@media (max-width: 1199px) {
+  .hero-intro { grid-template-columns: minmax(0, 1fr); }
+  .hero-intro > .hero__mark,
+  .hero-intro > .house-hero__mark { display: none; }
+}
+@media (max-width: 575px) {
+  .hero-intro__copy { gap: 16px; }
+}

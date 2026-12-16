@@ -38,17 +38,6 @@
   );
 }
 
-.hero__mark {
-  position: absolute;
-  top: 22%;
-  right: 7%;
-  width: min(32vw, 390px);
-  height: auto;
-  opacity: 1;
-  pointer-events: none;
-  z-index: 1;
-}
-
 .hero__body {
   position: relative;
   z-index: 2;
@@ -140,20 +129,12 @@
     padding: 160px 24px 40px;
   }
 
-  .hero__mark {
-    width: min(28vw, 280px);
-  }
-
-  .hero__facts {
+.hero__facts {
     grid-template-columns: 1fr 1fr;
   }
 }
 
-@media (max-width: 1199px) {
-  .hero__mark {
-    display: none;
-  }
-}
+
 
 @media (max-width: 575px) {
   .hero {
@@ -162,11 +143,7 @@
     text-align: left;
   }
 
-  .hero__mark {
-    display: none;
-  }
-
-  .hero__logo {
+.hero__logo {
     display: block;
     width: 148px;
     height: auto;

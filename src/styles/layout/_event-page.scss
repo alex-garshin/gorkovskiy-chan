@@ -11,11 +11,6 @@
 .events-hero__body { gap: 36px; }
 .events-hero__title { max-width: 1000px; }
 .events-hero__text { max-width: 860px; line-height: 1.25; }
-.events-hero__mark {
-  right: max(48px, calc((100% - var(--container)) / 2));
-  width: min(22vw, 370px);
-}
-
 .events-formats { padding-top: var(--section-space); }
 .events-formats__tabs { max-width: 1060px; margin: 0 auto 64px; }
 .events-formats__tabs .btn { height: auto; min-height: 76px; padding: 16px 20px; font-size: 30px; line-height: 1.2; }
@@ -23,15 +18,14 @@
 .events-formats .celebration__ideas { margin-top: 0; }
 
 @media (min-width: 1400px) {
-  .events-hero__title { font-size: clamp(64px, 4.2vw, 80px); max-width: 65%; }
-  .events-hero__text { max-width: 55%; }
+  .events-hero__title { font-size: clamp(64px, 4.2vw, 80px); max-width: 100%; }
+  .events-hero__text { max-width: 100%; }
 }
 
 @media (max-width: 1399px) {
   .events-hero__title { max-width: 760px; }
   .events-hero__text { max-width: 640px; }
-  .events-hero__mark { right: 24px; width: 22vw; }
-  .events-formats__tabs .btn { font-size: 24px; }
+.events-formats__tabs .btn { font-size: 24px; }
 }
 
 @media (max-width: 767px) {
