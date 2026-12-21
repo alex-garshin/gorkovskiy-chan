@@ -23,21 +23,6 @@
   object-position: center;
 }
 
-.hero__bg::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    45deg,
-    var(--color-overlay) 0%,
-    rgba(36, 52, 39, 0.8) 22%,
-    rgba(36, 52, 39, 0.14) 40%,
-    rgba(36, 52, 39, 0.14) 55%,
-    rgba(36, 52, 39, 0.8) 64%,
-    var(--color-overlay) 100%
-  );
-}
-
 .hero__body {
   position: relative;
   z-index: 2;

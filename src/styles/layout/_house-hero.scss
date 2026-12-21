@@ -30,19 +30,6 @@
   object-position: center;
 }
 
-.house-hero__bg::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    180deg,
-    rgba(36, 52, 39, 0.48) 0%,
-    rgba(36, 52, 39, 0.2) 38%,
-    rgba(36, 52, 39, 0.42) 68%,
-    rgba(36, 52, 39, 0.72) 100%
-  );
-}
-
 .house-hero__body {
   position: relative;
   z-index: 2;
