@@ -22,7 +22,7 @@
   margin-top: -100px;
   height: auto;
   justify-self: end;
-  pointer-events: none;
+  pointer-events: auto;
 }
 .hero__content { max-width: none; }
 .hero-intro .hero__subtitle { margin: 0; }
@@ -38,3 +38,7 @@
 @media (max-width: 575px) {
   .hero-intro__copy { gap: 16px; }
 }
+
+.hero-logo-link { pointer-events: auto; }
+.hero-logo-link img { display: block; width: 100%; height: auto; }
+.hero-logo-link:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 6px; }
