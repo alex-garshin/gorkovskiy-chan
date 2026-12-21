@@ -42,3 +42,14 @@
 .hero-logo-link { pointer-events: auto; }
 .hero-logo-link img { display: block; width: 100%; height: auto; }
 .hero-logo-link:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 6px; }
+
+// All hero headings follow the house and bath typography scale.
+:root { --fs-hero-title: 80px; }
+.hero__title,
+.house-hero__title { font-size: var(--fs-hero-title); }
+@media (max-width: 1599px) {
+  :root { --fs-hero-title: 56px; }
+}
+@media (max-width: 575px) {
+  :root { --fs-hero-title: 36px; }
+}

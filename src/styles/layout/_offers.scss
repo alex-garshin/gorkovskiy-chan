@@ -249,3 +249,8 @@
     font-size: 16px;
   }
 }
+
+// Reduce heading sizes earlier without changing the content layout.
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .offer--photo .offer__title, .offer--light .offer__title { font-size: 28px; }
+}

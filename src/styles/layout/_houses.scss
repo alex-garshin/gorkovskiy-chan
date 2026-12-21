@@ -377,3 +377,8 @@
     border-color: var(--color-white);
   }
 }
+
+// Reduce heading sizes earlier without changing the content layout.
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .house__name { font-size: 28px; }
+}

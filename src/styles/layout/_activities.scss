@@ -266,3 +266,9 @@
     display: block;
   }
 }
+
+// Reduce heading sizes earlier without changing the content layout.
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .activity__name { font-size: 28px; }
+  .paid__name { font-size: 40px; }
+}

@@ -303,3 +303,8 @@
 @media (max-width: 575px) {
   .scenario__label { margin-bottom: 30px; }
 }
+
+// Reduce heading sizes earlier without changing the content layout.
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .scenario__name { font-size: 40px; }
+}

@@ -142,3 +142,8 @@
     font-size: 15px;
   }
 }
+
+// Reduce heading sizes earlier without changing the content layout.
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .quote__text { font-size: 40px; }
+}
