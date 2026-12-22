@@ -1,6 +1,6 @@
 .about-hero__text { max-width: 900px; margin: 0; font-size: 25px; line-height: 1.4; }
 .about-hero .house-hero__title { max-width: 1050px; }
-.about-hero .house-hero__body { padding-right: 400px; }
+
 .about-section { padding: var(--section-space) 48px; color: var(--color-wood); background: var(--color-cream); overflow: clip; }
 .about__inner { max-width: var(--container); margin: 0 auto; }
 .about__inner > .h2 { margin-bottom: 48px; }
@@ -36,8 +36,8 @@
 .about__invitation .btn { margin-top: 32px; }
 @media (max-width: 1399px) {
   .about-section { padding-right: 24px; padding-left: 24px; }
-  .about-hero .house-hero__body { padding-right: 300px; }
-  .about-hero .house-hero__title { font-size: 60px; }
+
+
   .about__copy, .about__card p, .about__cosmos p, .about__invitation p, .about-stat p, .about-hero__text { font-size: 20px; }
   .about__copy { margin: 32px 0; }
   .about__inner > .h2 { margin-bottom: 32px; }
@@ -49,8 +49,7 @@
   .about__founder figcaption { font-size: 20px; left: 24px; bottom: 24px; }
 }
 @media (max-width: 991px) {
-  .about-hero .house-hero__body { padding-right: 0; }
-  .about-hero .house-hero__mark { display: none; }
+
   .about__benefits { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .about__cosmos { padding: 32px; gap: 24px; }
   .about__invite { gap: 32px; }
@@ -59,7 +58,7 @@
 }
 @media (max-width: 575px) {
   .about-section { padding-right: 16px; padding-left: 16px; }
-  .about-hero .house-hero__title { font-size: 40px; }
+
   .about-hero__text, .about__copy, .about__card p, .about__cosmos p, .about__invitation p, .about-stat p { font-size: 16px; }
   .about__copy { margin: 24px 0; }
   .about__inner > .h2 { margin-bottom: 24px; }
@@ -123,4 +122,10 @@
 .about__tour iframe { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0; }
 @media (max-width: 575px) {
   .about__tour iframe { aspect-ratio: 3 / 4; }
+}
+
+// Reduce heading sizes earlier without changing the content layout.
+@media (min-width: 1400px) and (max-width: 1599px) {
+
+  .about__card .h3 { font-size: 36px; }
 }

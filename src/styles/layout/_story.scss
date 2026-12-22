@@ -103,7 +103,7 @@
   font-size: 50px;
   font-weight: 400;
   line-height: 1.05;
-  text-transform: uppercase;
+  text-transform: lowercase;
   color: var(--color-white);
 }
 
@@ -230,4 +230,9 @@
   .story__content .content {
     font-size: 15px;
   }
+}
+
+// Reduce heading sizes earlier without changing the content layout.
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .story__title { font-size: 40px; }
 }

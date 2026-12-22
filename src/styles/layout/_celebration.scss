@@ -201,3 +201,8 @@
 @media (prefers-reduced-motion: reduce) {
   .celebration-card img { transition: none; }
 }
+
+// Reduce heading sizes earlier without changing the content layout.
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .celebration-card__title { font-size: 18px; }
+}

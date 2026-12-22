@@ -29,7 +29,7 @@
 .footer__column-body { height: calc(100% - 92px); padding: 8px 26px 56px; border-left: 1px solid color-mix(in srgb, var(--color-cream) 20%, transparent); }
 .footer__column:first-child .footer__column-body { border-left: 0; padding-left: 8px; }
 .footer__column:last-child .footer__column-body { padding-right: 0; }
-.footer__column h2 { font-family: var(--font-display); font-weight: 400; font-size: 28px; line-height: 1.05; overflow-wrap: anywhere; text-transform: uppercase; margin: 0 0 36px; min-height: 58px; }
+.footer__column h2 { font-family: var(--font-display); font-weight: 400; font-size: 28px; line-height: 1.05; overflow-wrap: anywhere; text-transform: lowercase; margin: 0 0 36px; min-height: 58px; }
 .footer__column ul { display: grid; gap: 18px; }
 .footer__column li { font-size: 20px; line-height: 1.15; overflow-wrap: anywhere; }
 .footer a:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 5px; }

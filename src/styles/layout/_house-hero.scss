@@ -30,31 +30,6 @@
   object-position: center;
 }
 
-.house-hero__bg::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    180deg,
-    rgba(36, 52, 39, 0.48) 0%,
-    rgba(36, 52, 39, 0.2) 38%,
-    rgba(36, 52, 39, 0.42) 68%,
-    rgba(36, 52, 39, 0.72) 100%
-  );
-}
-
-.house-hero__mark {
-  position: absolute;
-  top: 50%;
-  right: 4%;
-  z-index: 1;
-  width: min(32vw, 400px);
-  height: auto;
-  transform: translateY(-42%);
-  opacity: 0.95;
-  pointer-events: none;
-}
-
 .house-hero__body {
   position: relative;
   z-index: 2;
@@ -80,7 +55,6 @@
 
 .house-hero__title {
   margin: 0;
-  font-size: 80px;
   line-height: 1.05;
   color: var(--color-white);
 }
@@ -145,9 +119,7 @@
     gap: 24px 32px;
   }
 
-  .house-hero__title {
-    font-size: 56px;
-  }
+
 
   .house-hero__text {
     font-size: 20px;
@@ -162,12 +134,7 @@
     font-size: 22px;
   }
 
-  .house-hero__mark {
-    width: min(34vw, 300px);
-    right: 3%;
-  }
-
-  .house-hero__tags {
+.house-hero__tags {
     flex-wrap: wrap;
   }
 
@@ -176,11 +143,7 @@
   }
 }
 
-@media (max-width: 1199px) {
-  .house-hero__mark {
-    display: none;
-  }
-}
+
 
 @media (max-width: 575px) {
   .house-hero {
@@ -188,11 +151,7 @@
     padding: 28px 16px 160px;
   }
 
-  .house-hero__mark {
-    display: none;
-  }
-
-  .house-hero__logo {
+.house-hero__logo {
     display: block;
     width: 148px;
     height: auto;
@@ -209,9 +168,7 @@
     gap: 10px;
   }
 
-  .house-hero__title {
-    font-size: 36px;
-  }
+
 
   .house-hero__text {
     max-width: none;

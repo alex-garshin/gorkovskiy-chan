@@ -123,3 +123,8 @@
     font-size: 16px;
   }
 }
+
+// Reduce heading sizes earlier without changing the content layout.
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .house-pets__title { font-size: 40px; }
+}

@@ -1,37 +1,11 @@
-.events-hero {
-  min-height: 100vh;
-  min-height: 100dvh;
-}
-
-.events-hero__bg::after {
-  background: linear-gradient(90deg, rgba(36, 52, 39, 0.7), rgba(36, 52, 39, 0.25)),
-    linear-gradient(180deg, rgba(36, 52, 39, 0.2), transparent 70%);
-}
-
-.events-hero__body { gap: 36px; }
-.events-hero__title { max-width: 1000px; }
-.events-hero__text { max-width: 860px; line-height: 1.25; }
-.events-hero__mark {
-  right: max(48px, calc((100% - var(--container)) / 2));
-  width: min(22vw, 370px);
-}
-
 .events-formats { padding-top: var(--section-space); }
 .events-formats__tabs { max-width: 1060px; margin: 0 auto 64px; }
 .events-formats__tabs .btn { height: auto; min-height: 76px; padding: 16px 20px; font-size: 30px; line-height: 1.2; }
 .events-formats__tabs.is-author::before { transform: translateX(100%); }
 .events-formats .celebration__ideas { margin-top: 0; }
 
-@media (min-width: 1400px) {
-  .events-hero__title { font-size: clamp(64px, 4.2vw, 80px); max-width: 65%; }
-  .events-hero__text { max-width: 55%; }
-}
-
 @media (max-width: 1399px) {
-  .events-hero__title { max-width: 760px; }
-  .events-hero__text { max-width: 640px; }
-  .events-hero__mark { right: 24px; width: 22vw; }
-  .events-formats__tabs .btn { font-size: 24px; }
+.events-formats__tabs .btn { font-size: 24px; }
 }
 
 @media (max-width: 767px) {
@@ -39,10 +13,7 @@
 }
 
 @media (max-width: 575px) {
-  .events-hero__body { gap: 24px; }
-  .events-hero__title { font-size: 36px; }
-  .events-hero__text { font-size: 16px; }
-  .events-formats { padding-top: var(--section-space); }
+.events-formats { padding-top: var(--section-space); }
   .events-formats__tabs { margin-bottom: 36px; }
   .events-formats__tabs .btn { min-height: 64px; font-size: 16px; }
 }
@@ -228,4 +199,9 @@
 @media (prefers-reduced-motion: reduce) {
   .events-formats__tabs::before { transition: none; }
   .flatpickr-calendar.event-datepicker { animation: none; }
+}
+
+// Reduce heading sizes earlier without changing the content layout.
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .birthday-gift .h2 { font-size: 48px; }
 }

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Размер экрана</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px; background: #e4dace; color: #243427; font-family: system-ui, sans-serif; }
+    main { max-width: 640px; margin: 24px auto; }
+    h1 { font-size: 28px; }
+    .size { margin: 16px 0 8px; font-size: clamp(36px, 9vw, 64px); font-weight: 700; }
+    p { line-height: 1.5; }
+    dl { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px; padding: 24px; margin-top: 32px; border-radius: 16px; background: #f5efe6; }
+    dt, dd { margin: 0; }
+    dd { font-weight: 700; text-align: right; }
+    .hint { opacity: .8; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Размер окна сайта</h1>
+    <div class="size" id="viewport">—</div>
+    <p>Ширина × высота в CSS-пикселях. По этой ширине срабатывают брейкпоинты сайта.</p>
+    <dl>
+      <dt>Экран (CSS-пиксели)</dt><dd id="screen">—</dd>
+      <dt>Доступная область экрана</dt><dd id="available">—</dd>
+      <dt>Плотность пикселей (DPR)</dt><dd id="dpr">—</dd>
+      <dt>Видимая область</dt><dd id="visual">—</dd>
+      <dt>Масштаб жестом</dt><dd id="zoom">—</dd>
+      <dt>Ориентация окна</dt><dd id="orientation">—</dd>
+    </dl>
+    <p class="hint">Данные обновляются при изменении размера окна и повороте устройства. Размер экрана указан в CSS-пикселях: он может отличаться от физического разрешения матрицы.</p>
+  </main>
+  <script>
+    const write = (id, value) => { document.getElementById(id).textContent = value }
+    const size = (width, height) => `${Math.round(width)} × ${Math.round(height)}`
+    function update() {
+      write('viewport', size(window.innerWidth, window.innerHeight))
+      write('screen', size(screen.width, screen.height))
+      write('available', size(screen.availWidth, screen.availHeight))
+      write('dpr', String(window.devicePixelRatio || 1))
+      const visual = window.visualViewport
+      write('visual', visual ? size(visual.width, visual.height) : size(innerWidth, innerHeight))
+      write('zoom', `${Math.round((visual?.scale || 1) * 100)}%`)
+      write('orientation', innerWidth > innerHeight ? 'Горизонтальная' : 'Вертикальная')
+    }
+    window.addEventListener('resize', update)
+    window.addEventListener('pageshow', update)
+    window.visualViewport?.addEventListener('resize', update)
+    update()
+  </script>
+</body>
+</html>

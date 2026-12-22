@@ -145,3 +145,8 @@
 }
 
 .banya-extra .dot-label { color: var(--color-brown); }
+
+// Reduce heading sizes earlier without changing the content layout.
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .banya-extra__name { font-size: 28px; }
+}
