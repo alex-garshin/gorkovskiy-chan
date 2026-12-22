@@ -1,5 +1,7 @@
+import './booking.js'
+
 const bar = document.querySelector('.bar')
-const features = document.querySelector('.booking + .features')
+const features = document.querySelector('.page--home > .features')
 
 if (bar) {
   const mq = window.matchMedia('(max-width: 575px)')

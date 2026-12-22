@@ -157,6 +157,7 @@
 
   .story--light .story__inner {
     flex-direction: column;
+    flex-wrap: nowrap;
     gap: 20px;
   }
 
@@ -177,17 +178,29 @@
   }
 
   .story--light .story__stack {
-    display: flex;
+    display: block;
+    flex: none;
+    width: 100%;
     order: 2;
     height: auto;
     gap: 16px;
   }
 
   .story--light .story__shot {
+    position: relative;
     flex: 0 0 auto;
     width: 100%;
     height: auto;
     aspect-ratio: 478 / 326;
+  }
+
+  .story--light .story__shot + .story__shot {
+    margin-top: 16px;
+  }
+
+  .story--light .story__shot img {
+    position: absolute;
+    inset: 0;
   }
 
   .story--light .story__content {

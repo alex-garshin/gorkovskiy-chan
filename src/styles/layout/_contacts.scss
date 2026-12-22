@@ -123,7 +123,8 @@
 .contacts-hero__logo {
   position: relative;
   z-index: 1;
-  width: min(520px, 60vw);
+  width: 520px;
+  max-width: 80%;
   height: auto;
 }
 
@@ -133,5 +134,5 @@
 
 @media (max-width: 575px) {
   .contacts-hero { min-height: 540px; padding: 140px 20px 180px; }
-  .contacts-hero__logo { width: min(320px, 80vw); }
+  .contacts-hero__logo { width: 280px; max-width: 100%; }
 }

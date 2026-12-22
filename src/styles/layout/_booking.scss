@@ -2,7 +2,7 @@
   position: relative;
   z-index: 2;
   margin: -100px auto 0;
-  padding: 0 48px;
+  padding-inline: var(--page-gutter);
 }
 
 .booking__box {
@@ -16,7 +16,6 @@
 @media (max-width: 1399px) {
   .booking {
     margin-top: -56px;
-    padding: 0 24px;
   }
 
   .booking__box {
@@ -26,11 +25,16 @@
 
 @media (max-width: 575px) {
   .booking {
-    margin-top: -100px;
-    padding: 0 16px;
+    margin: 0 auto var(--section-space);
+    padding-inline: 0;
   }
 
   .booking__box {
     border-radius: 15px;
+  }
+  // These sections are full-width; other parents already supply their gutters.
+  .events-formats > .booking,
+  .contacts > .booking {
+    padding-inline: var(--page-gutter);
   }
 }

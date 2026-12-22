@@ -1,7 +1,7 @@
 // Text and logo share the content boundaries and the same vertical center.
 .hero-intro {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(280px, 24vw, 375px);
+  grid-template-columns: minmax(0, 1fr) 375px;
   align-items: center;
   gap: 64px;
   width: 100%;
