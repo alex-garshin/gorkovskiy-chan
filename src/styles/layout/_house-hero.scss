@@ -97,6 +97,8 @@
 
 .house-hero__tags {
   flex-wrap: nowrap;
+  // Together with the body's 28px gap, keep 80px before the tags.
+  margin-top: 52px;
 }
 
 .house-hero__actions {
@@ -135,6 +137,7 @@
 
   .house-hero__tags {
     flex-wrap: wrap;
+    margin-top: 58px;
   }
 
   .house-hero__actions {
@@ -164,6 +167,10 @@
 
   .house-hero__body {
     gap: 20px;
+  }
+
+  .house-hero__tags {
+    margin-top: 60px;
   }
 }
 
@@ -215,6 +222,10 @@
 
   .house-hero__body {
     gap: 16px;
+  }
+
+  .house-hero__tags {
+    margin-top: 64px;
   }
 
   .house-hero__head {

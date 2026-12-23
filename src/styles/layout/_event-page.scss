@@ -423,6 +423,18 @@
 }
 
 @media (min-width: 1200px) and (max-width: 1599px) {
+  .event-request__form {
+    gap: 18px;
+  }
+
+  .event-request__row {
+    gap: 12px;
+  }
+
+  .event-request__consent {
+    margin: 24px 0 18px;
+  }
+
   .events-formats__tabs .btn {
     font-size: 18px;
   }
