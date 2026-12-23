@@ -3,7 +3,7 @@
   display: flex;
   align-items: center;
   height: 470px;
-  padding: 0 48px;
+  padding: 0 var(--page-gutter);
   color: var(--color-white);
   overflow: hidden;
 }
@@ -34,7 +34,7 @@
     rgba(36, 52, 39, 0.36) 52%,
     rgba(36, 52, 39, 0.22) 78%,
     rgba(36, 52, 39, 0.16) 100%
-  );
+    );
 }
 
 .house-pets__inner {
@@ -69,9 +69,24 @@
   color: var(--color-white);
 }
 
+@media (min-width: 576px) and (max-width: 1599px) {
+  .house-pets {
+    height: auto;
+    min-height: 420px;
+    padding-block: 48px;
+  }
+}
+
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .house-pets__title {
+    font-size: 40px;
+  }
+}
+
 @media (max-width: 1399px) {
   .house-pets {
-    padding: 0 24px;
+    padding: 0 var(--page-gutter);
+    padding-block: 48px;
   }
 
   .house-pets__inner {
@@ -88,6 +103,12 @@
   }
 }
 
+@media (min-width: 576px) and (max-width: 1199px) {
+  .house-pets__title {
+    font-size: 36px;
+  }
+}
+
 @media (max-width: 767px) {
   .house-pets__inner {
     grid-template-columns: minmax(0, 1fr);
@@ -100,12 +121,18 @@
   }
 }
 
+@media (min-width: 576px) and (max-width: 767px) {
+  .house-pets__title {
+    font-size: 36px;
+  }
+}
+
 @media (max-width: 575px) {
   .house-pets {
     height: auto;
     min-height: 420px;
     align-items: flex-end;
-    padding: 28px 16px 40px;
+    padding: 28px var(--page-gutter) 40px;
   }
 
   .house-pets__inner {
@@ -122,9 +149,4 @@
   .house-pets__prices {
     font-size: 16px;
   }
-}
-
-// Reduce heading sizes earlier without changing the content layout.
-@media (min-width: 1400px) and (max-width: 1599px) {
-  .house-pets__title { font-size: 40px; }
 }

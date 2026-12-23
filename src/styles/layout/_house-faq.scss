@@ -1,5 +1,5 @@
 .house-faq {
-  padding: var(--section-space) 48px;
+  padding: var(--section-space) var(--page-gutter);
   background: var(--color-cream);
 }
 
@@ -97,9 +97,15 @@
   line-height: 1.45;
 }
 
+@media (min-width: 576px) and (max-width: 1599px) {
+  .faq__content {
+    font-size: var(--fs-text);
+  }
+}
+
 @media (max-width: 1399px) {
   .house-faq {
-    padding: var(--section-space) 24px;
+    padding: var(--section-space) var(--page-gutter);
   }
 
   .house-faq__title {
@@ -118,13 +124,13 @@
 
   .faq__content {
     padding: 22px 24px 26px;
-    font-size: 16px;
+    font-size: var(--fs-text);
   }
 }
 
 @media (max-width: 575px) {
   .house-faq {
-    padding: var(--section-space) 16px;
+    padding: var(--section-space) var(--page-gutter);
   }
 
   .house-faq__title {
@@ -157,6 +163,6 @@
 
   .faq__content {
     padding: 18px 18px 22px;
-    font-size: 14px;
+    font-size: var(--fs-text);
   }
 }

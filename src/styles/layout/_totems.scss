@@ -19,7 +19,7 @@
 
 @media (max-width: 1399px) {
   .totems-hero {
-    padding: 200px 24px 140px;
+    padding: 200px var(--page-gutter) 140px;
   }
 
   .totems-hero__body {
@@ -31,9 +31,33 @@
   }
 }
 
+@media (min-width: 576px) and (max-width: 1199px) {
+  .totems-hero__text {
+    font-size: 18px;
+  }
+
+  .totems-hero {
+    padding: 148px var(--page-gutter) 64px;
+  }
+
+  .totems-hero__body {
+    gap: 20px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+  .totems-hero__text {
+    font-size: 16px;
+  }
+
+  .totems-hero {
+    padding: 128px var(--page-gutter) 48px;
+  }
+}
+
 @media (max-width: 575px) {
   .totems-hero {
-    padding: 28px 16px 160px;
+    padding: 28px var(--page-gutter) 160px;
   }
 
   .totems-hero__body {

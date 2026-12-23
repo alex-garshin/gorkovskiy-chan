@@ -1,5 +1,5 @@
 .house-options {
-  padding: var(--section-space) 48px;
+  padding: var(--section-space) var(--page-gutter);
   background: var(--color-cream);
   overflow-x: clip;
 }
@@ -39,7 +39,7 @@
 
 @media (max-width: 1399px) {
   .house-options {
-    padding: var(--section-space) 24px;
+    padding: var(--section-space) var(--page-gutter);
   }
 
   .house-options__note {
@@ -49,7 +49,7 @@
 
 @media (max-width: 575px) {
   .house-options {
-    padding: var(--section-space) 16px;
+    padding: var(--section-space) var(--page-gutter);
   }
 
   .house-options__title {

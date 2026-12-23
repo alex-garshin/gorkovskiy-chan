@@ -4,7 +4,7 @@
   flex-direction: column;
   min-height: 100vh;
   min-height: 100dvh;
-  padding: 200px 48px 48px;
+  padding: 200px var(--page-gutter) 48px;
   color: var(--color-white);
 }
 
@@ -42,6 +42,7 @@
 
 .hero__title {
   color: var(--color-white);
+  font-size: var(--fs-hero-title);
 }
 
 .hero__subtitle {
@@ -111,24 +112,138 @@
 
 @media (max-width: 1399px) {
   .hero {
-    padding: 160px 24px 40px;
+    padding: 160px var(--page-gutter) 40px;
   }
 
-.hero__facts {
+  .hero__facts {
     grid-template-columns: 1fr 1fr;
   }
 }
 
+@media (min-width: 1200px) and (max-width: 1399px) {
+  .hero {
+    padding: 148px 32px 32px;
+  }
 
+  .hero__body {
+    padding-bottom: 0;
+  }
+
+  .hero__title {
+    font-size: 48px;
+  }
+
+  .hero__subtitle {
+    max-width: 740px;
+    font-size: 20px;
+  }
+
+  .hero__actions {
+    margin-top: 22px;
+  }
+
+  .hero__actions .btn {
+    height: 48px;
+    padding-inline: 22px;
+    font-size: 20px;
+  }
+
+  .hero__facts {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 80px;
+  }
+
+  .hero__fact {
+    gap: 10px;
+    padding: 14px 12px;
+    font-size: 16px;
+  }
+
+  .hero__icon {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 1199px) {
+  .hero {
+    padding: 148px 24px 32px;
+  }
+
+  .hero__body {
+    padding-bottom: 0;
+  }
+
+  .hero__title {
+    font-size: 44px;
+  }
+
+  .hero__subtitle {
+    max-width: 740px;
+    font-size: 18px;
+  }
+
+  .hero__actions {
+    gap: 12px;
+    margin-top: 22px;
+  }
+
+  .hero__actions .btn {
+    height: 48px;
+    padding-inline: 20px;
+    font-size: 18px;
+  }
+
+  .hero__facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 80px;
+  }
+
+  .hero__fact {
+    gap: 10px;
+    padding: 14px 12px;
+    font-size: 16px;
+  }
+
+  .hero__icon {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+  .hero {
+    padding: 128px 16px 32px;
+  }
+
+  .hero__title {
+    font-size: 36px;
+  }
+
+  .hero__subtitle {
+    font-size: 16px;
+  }
+
+  .hero__actions .btn {
+    padding-inline: 16px;
+    font-size: 16px;
+  }
+
+  .hero__fact {
+    font-size: 14px;
+  }
+}
 
 @media (max-width: 575px) {
   .hero {
     min-height: 0;
-    padding: 28px 16px 60px;
+    padding: 28px var(--page-gutter) 60px;
     text-align: left;
   }
 
-.hero__logo {
+  .hero__logo {
     display: block;
     width: 148px;
     height: auto;
@@ -142,8 +257,6 @@
   .hero__content {
     max-width: none;
   }
-
-
 
   .hero__subtitle {
     max-width: none;

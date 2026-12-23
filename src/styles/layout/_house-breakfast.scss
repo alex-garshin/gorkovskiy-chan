@@ -3,7 +3,7 @@
   display: flex;
   align-items: center;
   height: 470px;
-  padding: 0 48px;
+  padding: 0 var(--page-gutter);
   color: var(--color-white);
   overflow: hidden;
 }
@@ -33,7 +33,7 @@
     rgba(36, 52, 39, 0.62) 34%,
     rgba(36, 52, 39, 0.38) 62%,
     rgba(36, 52, 39, 0.28) 100%
-  );
+    );
 }
 
 .house-breakfast__inner {
@@ -64,9 +64,24 @@
   color: var(--color-white);
 }
 
+@media (min-width: 576px) and (max-width: 1599px) {
+  .house-breakfast {
+    height: auto;
+    min-height: 420px;
+    padding-block: 48px;
+  }
+}
+
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .house-breakfast__title {
+    font-size: 40px;
+  }
+}
+
 @media (max-width: 1399px) {
   .house-breakfast {
-    padding: 0 24px;
+    padding: 0 var(--page-gutter);
+    padding-block: 48px;
   }
 
   .house-breakfast__inner {
@@ -81,6 +96,12 @@
   .house-breakfast__text {
     max-width: 240px;
     font-size: 16px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 1199px) {
+  .house-breakfast__title {
+    font-size: 36px;
   }
 }
 
@@ -100,12 +121,18 @@
   }
 }
 
+@media (min-width: 576px) and (max-width: 767px) {
+  .house-breakfast__title {
+    font-size: 36px;
+  }
+}
+
 @media (max-width: 575px) {
   .house-breakfast {
     height: auto;
     min-height: 420px;
     align-items: flex-end;
-    padding: 28px 16px 40px;
+    padding: 28px var(--page-gutter) 40px;
   }
 
   .house-breakfast__inner {
@@ -123,9 +150,4 @@
     max-width: 280px;
     font-size: 16px;
   }
-}
-
-// Reduce heading sizes earlier without changing the content layout.
-@media (min-width: 1400px) and (max-width: 1599px) {
-  .house-breakfast__title { font-size: 40px; }
 }

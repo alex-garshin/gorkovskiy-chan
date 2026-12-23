@@ -1,5 +1,5 @@
 .house-more {
-  padding: var(--section-space) 48px;
+  padding: var(--section-space) var(--page-gutter);
   background: var(--color-cream);
   overflow-x: clip;
 }
@@ -16,7 +16,9 @@
 
 .house-more__slider {
   position: relative;
+
   max-width: var(--container);
+
   margin: 0 auto;
 }
 
@@ -36,7 +38,7 @@
 
 @media (max-width: 1399px) {
   .house-more {
-    padding: var(--section-space) 24px;
+    padding: var(--section-space) var(--page-gutter);
   }
 
   .house-more__title {
@@ -46,11 +48,12 @@
   .house-more__action {
     margin-top: 36px;
   }
+
 }
 
 @media (max-width: 575px) {
   .house-more {
-    padding: var(--section-space) 16px;
+    padding: var(--section-space) var(--page-gutter);
   }
 
   .house-more__title {
@@ -60,10 +63,12 @@
   .house-more__slider {
     width: calc(100% + 16px);
     margin-right: -16px;
+
   }
 
   .house-more__slider .slider-nav--next {
-    // The slider extends 16px beyond the section's right padding.
+    /* The slider extends 16px beyond the section's right padding. */
+
     right: 24px;
   }
 

@@ -17,10 +17,15 @@
 
 .collection__description {
   position: relative;
+
   margin: 0;
+
   padding: 16px 0 16px 48px;
+
   border-left: 1px solid currentColor;
+
   font-size: 20px;
+
   line-height: 1.25;
 
   &::before {
@@ -38,12 +43,19 @@
 
 .collection__tabs {
   position: relative;
+
   isolation: isolate;
+
   display: flex;
+
   max-width: 680px;
+
   margin: 64px auto 80px;
+
   padding: 12px;
+
   border-radius: 16px;
+
   background: var(--color-cream-warm);
 
   &::before {
@@ -66,6 +78,7 @@
 
 .collection__tab {
   flex: 1;
+
   color: inherit;
 
   &[aria-selected='true'] {
@@ -75,7 +88,9 @@
 
 .collection__grid {
   display: grid;
+
   grid-template-columns: repeat(3, minmax(0, 1fr));
+
   gap: 18px;
 
   &[hidden] {
@@ -85,15 +100,25 @@
 
 .collection-card {
   display: flex;
+
   flex-direction: column;
+
   min-width: 0;
+
   padding: 24px;
+
   border: 0;
+
   border-radius: 12px;
+
   background: var(--color-forest);
+
   color: var(--color-white);
+
   text-align: left;
+
   cursor: pointer;
+
   transition: background-color 0.25s ease;
 
   &--painting {
@@ -103,11 +128,17 @@
 
 .collection-card__image {
   display: grid;
+
   place-items: center;
+
   width: 100%;
+
   aspect-ratio: 1.24;
+
   max-height: 370px;
+
   border-radius: 12px;
+
   overflow: hidden;
 
   img {
@@ -115,7 +146,6 @@
     height: 100%;
     object-fit: cover;
   }
-
 }
 
 .collection-card__head {
@@ -130,15 +160,25 @@
 
 .collection-card__arrow {
   position: relative;
+
   display: grid;
+
   place-items: center;
+
   flex-shrink: 0;
+
   width: 66px;
+
   height: 66px;
+
   border: 1px solid currentColor;
+
   border-radius: 50%;
+
   background: rgba(255, 255, 255, 0.1);
+
   font-size: 0;
+
   transition: background-color 0.25s ease;
 
   &::before {
@@ -186,28 +226,6 @@
   line-height: 1.3;
 }
 
-@media (max-width: 1399px) {
-  .collection { padding: var(--section-space) 24px; }
-  .collection__intro { gap: 32px; }
-  .collection__description { padding-left: 32px; font-size: 18px; }
-  .collection-card { padding: 20px; }
-  .collection-card__text { font-size: 18px; }
-}
-
-@media (max-width: 991px) {
-  .collection__intro { grid-template-columns: 1fr; }
-  .collection__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .collection__tabs { margin: 40px auto; }
-}
-
-@media (max-width: 575px) {
-  .collection { padding: var(--section-space) 16px; }
-  .collection__description { padding-left: 24px; font-size: 16px; }
-  .collection__grid { grid-template-columns: 1fr; gap: 16px; }
-  .collection-card__head { margin: 20px 0; min-height: 60px; }
-  .collection-card__text { margin-bottom: 8px; font-size: 16px; }
-}
-
 @media (prefers-reduced-motion: reduce) {
   .collection__tabs::before,
   .collection__tab {
@@ -217,5 +235,104 @@
   .collection-card,
   .collection-card__arrow {
     transition: none;
+  }
+}
+
+@media (max-width: 1399px) {
+  .collection {
+    padding: var(--section-space) 24px;
+  }
+
+  .collection__intro {
+    gap: 32px;
+  }
+
+  .collection__description {
+    padding-left: 32px;
+    font-size: 18px;
+  }
+
+  .collection-card {
+    padding: 20px;
+  }
+
+  .collection-card__text {
+    font-size: 18px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 1199px) {
+  .collection__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .collection__intro {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 991px) {
+  .collection__intro {
+    grid-template-columns: 1fr;
+  }
+
+  .collection__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .collection__tabs {
+    margin: 40px auto;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+  .collection-card {
+    padding: 16px;
+  }
+
+  .collection-card__head {
+    gap: 12px;
+    margin-block: 16px;
+    min-height: 48px;
+  }
+
+  .collection-card__head .h3 {
+    font-size: 24px;
+  }
+
+  .collection-card__arrow {
+    width: 40px;
+    height: 40px;
+  }
+
+  .collection-card__text {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 575px) {
+  .collection {
+    padding: var(--section-space) 16px;
+  }
+
+  .collection__description {
+    padding-left: 24px;
+    font-size: 16px;
+  }
+
+  .collection__grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .collection-card__head {
+    margin: 20px 0;
+    min-height: 60px;
+  }
+
+  .collection-card__text {
+    margin-bottom: 8px;
+    font-size: 16px;
   }
 }

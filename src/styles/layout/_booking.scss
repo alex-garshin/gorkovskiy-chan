@@ -32,7 +32,9 @@
   .booking__box {
     border-radius: 15px;
   }
-  // These sections are full-width; other parents already supply their gutters.
+
+  /* These sections are full-width; other parents already supply their gutters. */
+
   .events-formats > .booking,
   .contacts > .booking {
     padding-inline: var(--page-gutter);

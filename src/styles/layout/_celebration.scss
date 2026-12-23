@@ -1,5 +1,5 @@
 .celebration {
-  padding: var(--section-space) 48px;
+  padding: var(--section-space) var(--page-gutter);
   background: var(--color-cream);
   color: var(--color-wood);
 }
@@ -151,56 +151,224 @@
   margin-top: 44px;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .celebration-card img {
+    transition: none;
+  }
+}
+
+.celebration:not(.events-formats) {
+  padding-inline: var(--page-gutter);
+}
+
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .celebration-card__title {
+    font-size: 18px;
+  }
+}
+
 @media (max-width: 1399px) {
-  .celebration { padding: var(--section-space) 24px; }
-  .celebration__head { gap: 40px; margin-bottom: 48px; }
+  .celebration {
+    padding: var(--section-space) var(--page-gutter);
+  }
+
+  .celebration__head {
+    gap: 40px;
+    margin-bottom: 48px;
+  }
+
   .celebration__intro,
   .celebration__eyebrow,
   .celebration__description,
   .celebration__support p,
-  .celebration-card__title { font-size: 18px; }
-  .celebration-card__title { left: 32px; right: 65px; bottom: 30px; }
-  .celebration-card__arrow { right: 30px; bottom: 28px; }
-  .celebration__ideas { margin-top: 64px; padding: 48px; }
-  .celebration__description { margin: 32px 0 40px; }
-  .celebration-card--tall .celebration-card__title { left: 22px; right: 18px; bottom: 24px; }
-  .celebration__support { gap: 36px; padding: 32px 40px; }
-  .celebration__desktop-break { display: none; }
+  .celebration-card__title {
+    font-size: 18px;
+  }
+
+  .celebration-card__title {
+    left: 32px;
+    right: 65px;
+    bottom: 30px;
+  }
+
+  .celebration-card__arrow {
+    right: 30px;
+    bottom: 28px;
+  }
+
+  .celebration__ideas {
+    margin-top: 64px;
+    padding: 48px;
+  }
+
+  .celebration__description {
+    margin: 32px 0 40px;
+  }
+
+  .celebration-card--tall .celebration-card__title {
+    left: 22px;
+    right: 18px;
+    bottom: 24px;
+  }
+
+  .celebration__support {
+    gap: 36px;
+    padding: 32px 40px;
+  }
+
+  .celebration__desktop-break {
+    display: none;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1399px) {
+  .celebration__ideas {
+    padding: 32px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 1199px) {
+  .celebration__head {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .celebration__ideas {
+    padding: 32px;
+  }
+
+  .celebration__formats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .celebration-card {
+    aspect-ratio: 1.8;
+  }
+
+  .celebration__support {
+    gap: 24px;
+    padding: 28px;
+  }
 }
 
 @media (max-width: 991px) {
-  .celebration__head { grid-template-columns: 1fr; gap: 24px; }
-  .celebration__formats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .celebration-card { aspect-ratio: 1.8; }
-  .celebration__support { gap: 24px; padding: 28px; }
+  .celebration__head {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .celebration__formats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .celebration-card {
+    aspect-ratio: 1.8;
+  }
+
+  .celebration__support {
+    gap: 24px;
+    padding: 28px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+  .celebration__ideas {
+    padding: 24px;
+  }
+
+  .celebration-card__title {
+    left: 20px;
+    right: 48px;
+    bottom: 20px;
+    font-size: 16px;
+  }
+
+  .celebration-card__arrow {
+    right: 20px;
+    bottom: 20px;
+  }
+
+  .celebration__support {
+    grid-template-columns: 56px minmax(0, 1fr);
+    padding: 24px;
+    gap: 20px;
+  }
+
+  .celebration__support img {
+    width: 56px;
+    height: 56px;
+  }
 }
 
 @media (max-width: 575px) {
-  .celebration { padding: var(--section-space) 16px; }
-  .celebration__head { gap: 16px; margin-bottom: 28px; }
+  .celebration {
+    padding: var(--section-space) var(--page-gutter);
+  }
+
+  .celebration__head {
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+
   .celebration__intro,
   .celebration__eyebrow,
   .celebration__description,
   .celebration__support p,
-  .celebration-card__title { font-size: 16px; }
-  .celebration__grid { grid-template-columns: 1fr; gap: 12px; }
-  .celebration-card__title { left: 20px; bottom: 24px; }
-  .celebration-card__arrow { right: 20px; bottom: 22px; }
-  .celebration__ideas { margin-top: 40px; padding: 28px 16px; }
-  .celebration__eyebrow { margin-bottom: 24px; }
-  .celebration__description { margin: 24px 0 28px; }
-  .celebration__formats { grid-template-columns: 1fr; gap: 12px; }
-  .celebration__support { grid-template-columns: 1fr; gap: 20px; margin-top: 20px; padding: 24px 20px; }
-  .celebration__support img { width: 56px; height: 56px; }
-  .celebration__support .celebration__support-title { margin-bottom: 18px; }
-  .celebration__action { width: 100%; margin-top: 28px; }
-}
+  .celebration-card__title {
+    font-size: 16px;
+  }
 
-@media (prefers-reduced-motion: reduce) {
-  .celebration-card img { transition: none; }
-}
+  .celebration__grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
 
-// Reduce heading sizes earlier without changing the content layout.
-@media (min-width: 1400px) and (max-width: 1599px) {
-  .celebration-card__title { font-size: 18px; }
+  .celebration-card__title {
+    left: 20px;
+    bottom: 24px;
+  }
+
+  .celebration-card__arrow {
+    right: 20px;
+    bottom: 22px;
+  }
+
+  .celebration__ideas {
+    margin-top: 40px;
+    padding: 28px 16px;
+  }
+
+  .celebration__eyebrow {
+    margin-bottom: 24px;
+  }
+
+  .celebration__description {
+    margin: 24px 0 28px;
+  }
+
+  .celebration__formats {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .celebration__support {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-top: 20px;
+    padding: 24px 20px;
+  }
+
+  .celebration__support img {
+    width: 56px;
+    height: 56px;
+  }
+
+  .celebration__support .celebration__support-title {
+    margin-bottom: 18px;
+  }
+
+  .celebration__action {
+    width: 100%;
+    margin-top: 28px;
+  }
 }

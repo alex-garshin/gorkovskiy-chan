@@ -10,7 +10,7 @@
   justify-content: center;
   min-height: 100vh;
   min-height: 100dvh;
-  padding: 180px 48px 140px;
+  padding: 180px var(--page-gutter) 140px;
   color: var(--color-white);
   overflow: hidden;
 }
@@ -57,6 +57,7 @@
   margin: 0;
   line-height: 1.05;
   color: var(--color-white);
+  font-size: var(--fs-hero-title);
 }
 
 .house-hero__price {
@@ -108,7 +109,7 @@
 
 @media (max-width: 1399px) {
   .house-hero {
-    padding: 140px 24px 110px;
+    padding: 140px var(--page-gutter) 110px;
   }
 
   .house-hero__body {
@@ -118,8 +119,6 @@
   .house-hero__head {
     gap: 24px 32px;
   }
-
-
 
   .house-hero__text {
     font-size: 20px;
@@ -134,7 +133,7 @@
     font-size: 22px;
   }
 
-.house-hero__tags {
+  .house-hero__tags {
     flex-wrap: wrap;
   }
 
@@ -143,15 +142,71 @@
   }
 }
 
+@media (min-width: 1200px) and (max-width: 1399px) {
+  .house-hero__title {
+    font-size: 48px;
+  }
+}
 
+@media (min-width: 576px) and (max-width: 1199px) {
+  .house-hero {
+    padding-top: 148px;
+    padding-bottom: 64px;
+  }
+
+  .house-hero__title {
+    font-size: 44px;
+  }
+
+  .house-hero__text {
+    font-size: 18px;
+  }
+
+  .house-hero__body {
+    gap: 20px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+  .house-hero {
+    padding-top: 128px;
+    padding-bottom: 48px;
+  }
+
+  .house-hero__title {
+    font-size: 36px;
+  }
+
+  .house-hero__text {
+    font-size: 16px;
+  }
+
+  .house-hero__head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .house-hero__price-value {
+    font-size: 32px;
+  }
+
+  .house-hero__price-from {
+    font-size: 18px;
+  }
+
+  .house-hero__price-unit {
+    font-size: 18px;
+  }
+}
 
 @media (max-width: 575px) {
   .house-hero {
     min-height: 0;
-    padding: 28px 16px 160px;
+    padding: 28px var(--page-gutter) 160px;
   }
 
-.house-hero__logo {
+  .house-hero__logo {
     display: block;
     width: 148px;
     height: auto;
@@ -167,8 +222,6 @@
     align-items: flex-start;
     gap: 10px;
   }
-
-
 
   .house-hero__text {
     max-width: none;
@@ -194,5 +247,9 @@
 
   .house-hero__actions .btn {
     width: 100%;
+  }
+
+  .house-hero__price {
+    flex-wrap: wrap;
   }
 }

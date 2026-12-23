@@ -1,5 +1,5 @@
 .museum {
-  padding: var(--section-space) 48px;
+  padding: var(--section-space) var(--page-gutter);
   background: var(--color-cream);
   overflow-x: clip;
 }
@@ -23,11 +23,17 @@
 
 .museum__intro {
   max-width: 1100px;
+
   margin-bottom: 50px;
+
   font-family: var(--font-sans);
+
   font-size: 20px;
+
   font-weight: 400;
+
   line-height: 1.45;
+
   color: var(--color-wood);
 
   p {
@@ -50,7 +56,9 @@
 
 .museum__slider {
   position: relative;
+
   max-width: var(--container);
+
   margin: 0 auto;
 }
 
@@ -111,9 +119,13 @@
 
 .exhibit__text {
   font-family: var(--font-sans);
+
   font-size: 18px;
+
   font-weight: 400;
+
   line-height: 1.45;
+
   color: var(--color-beige);
 
   p {
@@ -125,9 +137,25 @@
   }
 }
 
+@media (min-width: 576px) and (max-width: 1599px) {
+  .exhibit {
+    gap: 24px;
+  }
+
+  .exhibit__body {
+    gap: 24px;
+  }
+}
+
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .exhibit__name {
+    font-size: 28px;
+  }
+}
+
 @media (max-width: 1399px) {
   .museum {
-    padding: var(--section-space) 24px;
+    padding: var(--section-space) var(--page-gutter);
   }
 
   .museum__intro,
@@ -142,11 +170,28 @@
   .exhibit__text {
     font-size: 16px;
   }
+
+}
+
+@media (min-width: 576px) and (max-width: 1199px) {
+  .exhibit {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .exhibit__media {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+  .exhibit__name {
+    font-size: 26px;
+  }
 }
 
 @media (max-width: 575px) {
   .museum {
-    padding: var(--section-space) 16px;
+    padding: var(--section-space) var(--page-gutter);
   }
 
   .museum__head {
@@ -188,9 +233,5 @@
   .exhibit__text p {
     font-size: 13px;
   }
-}
 
-// Reduce heading sizes earlier without changing the content layout.
-@media (min-width: 1400px) and (max-width: 1599px) {
-  .exhibit__name { font-size: 28px; }
 }

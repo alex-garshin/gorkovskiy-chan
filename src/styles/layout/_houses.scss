@@ -1,5 +1,5 @@
 .houses {
-  padding: 0 48px var(--section-space);
+  padding: 0 var(--page-gutter) var(--section-space);
   background: var(--color-cream);
 }
 
@@ -182,6 +182,7 @@
   align-items: flex-end;
   justify-content: space-between;
   gap: 12px;
+  min-width: 0;
 }
 
 .house__name {
@@ -192,6 +193,7 @@
   line-height: 1.05;
   text-transform: lowercase;
   color: var(--color-white);
+  min-width: 0;
 }
 
 .house__price {
@@ -237,9 +239,25 @@
   object-position: center;
 }
 
+@media (min-width: 576px) and (max-width: 1599px) {
+  .house__meta {
+    flex-wrap: wrap;
+  }
+
+  .house__tags li {
+    white-space: normal;
+  }
+}
+
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .house__name {
+    font-size: 28px;
+  }
+}
+
 @media (max-width: 1399px) {
   .houses {
-    padding: 0 24px var(--section-space);
+    padding: 0 var(--page-gutter) var(--section-space);
   }
 
   .houses__head {
@@ -281,6 +299,12 @@
   }
 }
 
+@media (min-width: 576px) and (max-width: 1199px) {
+  .houses__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 991px) {
   .houses__grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -304,9 +328,15 @@
   }
 }
 
+@media (min-width: 576px) and (max-width: 767px) {
+  .house__name {
+    font-size: 26px;
+  }
+}
+
 @media (max-width: 575px) {
   .houses {
-    padding: 0 16px var(--section-space);
+    padding: 0 var(--page-gutter) var(--section-space);
   }
 
   .houses__head {
@@ -350,6 +380,7 @@
     flex-direction: row;
     align-items: flex-end;
     gap: 12px;
+    flex-wrap: wrap;
   }
 
   .house--logo {
@@ -358,6 +389,7 @@
 
   .house__name {
     font-size: 22px;
+    overflow-wrap: anywhere;
   }
 
   .house__price-value {
@@ -375,10 +407,6 @@
     font-size: 14px;
     padding: 8px 10px;
     border-color: var(--color-white);
+    white-space: normal;
   }
-}
-
-// Reduce heading sizes earlier without changing the content layout.
-@media (min-width: 1400px) and (max-width: 1599px) {
-  .house__name { font-size: 28px; }
 }

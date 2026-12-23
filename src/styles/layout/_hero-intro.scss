@@ -1,4 +1,5 @@
-// Text and logo share the content boundaries and the same vertical center.
+/* Text and logo share the content boundaries and the same vertical center. */
+
 .hero-intro {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 375px;
@@ -6,6 +7,7 @@
   gap: 64px;
   width: 100%;
 }
+
 .hero-intro__copy {
   display: flex;
   flex-direction: column;
@@ -13,6 +15,7 @@
   gap: 28px;
   min-width: 0;
 }
+
 .hero-intro > .hero__mark,
 .hero-intro > .house-hero__mark {
   display: block;
@@ -24,32 +27,97 @@
   justify-self: end;
   pointer-events: auto;
 }
-.hero__content { max-width: none; }
-.hero-intro .hero__subtitle { margin: 0; }
+
+.hero__content {
+  max-width: none;
+}
+
+.hero-intro .hero__subtitle {
+  margin: 0;
+}
+
+.hero-logo-link {
+  pointer-events: auto;
+}
+
+.hero-logo-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hero-logo-link:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 6px;
+}
+
+/* All hero headings follow the house and bath typography scale. */
+
+@media (min-width: 576px) and (max-width: 1599px) {
+  .hero-intro {
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 32px;
+  }
+}
+
 @media (max-width: 1399px) {
-  .hero-intro { gap: 40px; }
-  .hero-intro__copy { gap: 22px; }
+  .hero-intro {
+    gap: 40px;
+  }
+
+  .hero-intro__copy {
+    gap: 22px;
+  }
 }
+
+@media (min-width: 1200px) and (max-width: 1399px) {
+  .page--home .hero-intro {
+    grid-template-columns: minmax(0, 1fr) 260px;
+    gap: 32px;
+  }
+
+  .page--home .hero-intro__copy {
+    gap: 18px;
+  }
+
+  .page--home .hero-intro > .hero__mark {
+    margin-top: -48px;
+  }
+
+  .hero-intro {
+    grid-template-columns: minmax(0, 1fr) 260px;
+    gap: 32px;
+  }
+}
+
 @media (max-width: 1199px) {
-  .hero-intro { grid-template-columns: minmax(0, 1fr); }
+  .hero-intro {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .hero-intro > .hero__mark,
-  .hero-intro > .house-hero__mark { display: none; }
-}
-@media (max-width: 575px) {
-  .hero-intro__copy { gap: 16px; }
+  .hero-intro > .house-hero__mark {
+    display: none;
+  }
 }
 
-.hero-logo-link { pointer-events: auto; }
-.hero-logo-link img { display: block; width: 100%; height: auto; }
-.hero-logo-link:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 6px; }
+@media (min-width: 576px) and (max-width: 1199px) {
+  .page--home .hero-intro {
+    gap: 0;
+  }
 
-// All hero headings follow the house and bath typography scale.
-:root { --fs-hero-title: 80px; }
-.hero__title,
-.house-hero__title { font-size: var(--fs-hero-title); }
-@media (max-width: 1599px) {
-  :root { --fs-hero-title: 56px; }
+  .page--home .hero-intro__copy {
+    gap: 18px;
+  }
+
+  .hero-intro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
 }
+
 @media (max-width: 575px) {
-  :root { --fs-hero-title: 36px; }
+  .hero-intro__copy {
+    gap: 16px;
+  }
 }

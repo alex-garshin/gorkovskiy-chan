@@ -1,5 +1,5 @@
 .activities {
-  padding: var(--section-space) 48px;
+  padding: var(--section-space) var(--page-gutter);
   background: var(--color-cream);
   overflow-x: clip;
   color: var(--color-wood);
@@ -16,6 +16,7 @@
 
 .activities__slider {
   margin-bottom: 36px;
+
 }
 
 .activities__slider,
@@ -161,9 +162,29 @@
   color: var(--color-white);
 }
 
+@media (min-width: 576px) and (max-width: 1599px) {
+  .activity__text {
+    font-size: var(--fs-text);
+  }
+
+  .paid__text {
+    font-size: var(--fs-text);
+  }
+}
+
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .activity__name {
+    font-size: 28px;
+  }
+
+  .paid__name {
+    font-size: 40px;
+  }
+}
+
 @media (max-width: 1399px) {
   .activities {
-    padding: var(--section-space) 24px;
+    padding: var(--section-space) var(--page-gutter);
   }
 
   .activity {
@@ -175,7 +196,7 @@
   }
 
   .activity__text {
-    font-size: 16px;
+    font-size: var(--fs-text);
   }
 
   .paid {
@@ -189,17 +210,51 @@
   }
 
   .paid__text {
-    font-size: 18px;
+    font-size: var(--fs-text);
   }
 
   .activities__extra {
     font-size: 18px;
   }
+
+}
+
+@media (min-width: 576px) and (max-width: 1199px) {
+  .paid {
+    gap: 24px;
+  }
+
+  .paid__name {
+    font-size: 36px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+  .paid {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+
+  .paid__media {
+    height: 280px;
+  }
+
+  .paid__name {
+    font-size: 32px;
+  }
+
+  .paid__text {
+    font-size: var(--fs-text);
+  }
+
+  .activity__name {
+    font-size: 26px;
+  }
 }
 
 @media (max-width: 575px) {
   .activities {
-    padding: var(--section-space) 16px;
+    padding: var(--section-space) var(--page-gutter);
   }
 
   .activities__head {
@@ -223,7 +278,7 @@
   }
 
   .activity__text {
-    font-size: 14px;
+    font-size: var(--fs-text);
   }
 
   .paid {
@@ -252,7 +307,7 @@
   }
 
   .paid__text {
-    font-size: 14px;
+    font-size: var(--fs-text);
   }
 
   .activities__extra {
@@ -265,10 +320,5 @@
   .activities__extra--free {
     display: block;
   }
-}
 
-// Reduce heading sizes earlier without changing the content layout.
-@media (min-width: 1400px) and (max-width: 1599px) {
-  .activity__name { font-size: 28px; }
-  .paid__name { font-size: 40px; }
 }

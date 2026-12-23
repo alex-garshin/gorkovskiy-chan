@@ -3,7 +3,7 @@
   display: flex;
   align-items: center;
   min-height: 400px;
-  padding: var(--section-space) 48px;
+  padding: var(--section-space) var(--page-gutter);
   color: var(--color-white);
   overflow: hidden;
 }
@@ -33,7 +33,7 @@
     rgba(36, 52, 39, 0.62) 38%,
     rgba(36, 52, 39, 0.28) 68%,
     rgba(36, 52, 39, 0.18) 100%
-  );
+    );
 }
 
 .quote__inner {
@@ -84,10 +84,16 @@
   color: var(--color-white);
 }
 
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .quote__text {
+    font-size: 40px;
+  }
+}
+
 @media (max-width: 1399px) {
   .quote {
     min-height: 400px;
-    padding: var(--section-space) 24px;
+    padding: var(--section-space) var(--page-gutter);
   }
 
   .quote__text {
@@ -104,6 +110,12 @@
   }
 }
 
+@media (min-width: 576px) and (max-width: 1199px) {
+  .quote__text {
+    font-size: 36px;
+  }
+}
+
 @media (max-width: 991px) {
   .quote__inner {
     flex-direction: column;
@@ -116,10 +128,16 @@
   }
 }
 
+@media (min-width: 576px) and (max-width: 767px) {
+  .quote__text {
+    font-size: 36px;
+  }
+}
+
 @media (max-width: 575px) {
   .quote {
     min-height: 0;
-    padding: var(--section-space) 16px;
+    padding: var(--section-space) var(--page-gutter);
   }
 
   .quote__inner {
@@ -130,20 +148,16 @@
 
   .quote__text {
     max-width: none;
-    font-size: 40px;
+    font-size: 32px;
   }
 
   .quote__avatar {
-    width: 110px;
     height: 110px;
+    width: 80px;
+    height: 80px;
   }
 
   .quote__bio {
     font-size: 15px;
   }
-}
-
-// Reduce heading sizes earlier without changing the content layout.
-@media (min-width: 1400px) and (max-width: 1599px) {
-  .quote__text { font-size: 40px; }
 }

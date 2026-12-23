@@ -1,5 +1,5 @@
 .events {
-  padding: var(--section-space) 48px;
+  padding: var(--section-space) var(--page-gutter);
   background: var(--color-cream);
   overflow-x: clip;
   color: var(--color-wood);
@@ -25,7 +25,9 @@
 
 .events__slider {
   position: relative;
+
   max-width: var(--container);
+
   margin: 0 auto;
 }
 
@@ -91,9 +93,29 @@
   color: var(--color-beige);
 }
 
+@media (min-width: 576px) and (max-width: 1599px) {
+  .event {
+    gap: 24px;
+  }
+
+  .event__body {
+    gap: 24px;
+  }
+
+  .event__text {
+    font-size: var(--fs-text);
+  }
+}
+
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .event__name {
+    font-size: 28px;
+  }
+}
+
 @media (max-width: 1399px) {
   .events {
-    padding: var(--section-space) 24px;
+    padding: var(--section-space) var(--page-gutter);
   }
 
   .events__lead {
@@ -105,13 +127,30 @@
   }
 
   .event__text {
-    font-size: 16px;
+    font-size: var(--fs-text);
+  }
+
+}
+
+@media (min-width: 576px) and (max-width: 1199px) {
+  .event {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .event__media {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+  .event__name {
+    font-size: 26px;
   }
 }
 
 @media (max-width: 575px) {
   .events {
-    padding: var(--section-space) 16px;
+    padding: var(--section-space) var(--page-gutter);
   }
 
   .events__head {
@@ -138,10 +177,7 @@
   }
 
   .event__text {
-    font-size: 14px;
+    font-size: var(--fs-text);
   }
-}
-// Reduce heading sizes earlier without changing the content layout.
-@media (min-width: 1400px) and (max-width: 1599px) {
-  .event__name { font-size: 28px; }
+
 }

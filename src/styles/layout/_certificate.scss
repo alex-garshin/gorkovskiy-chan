@@ -1,5 +1,5 @@
 .certificate {
-  padding: var(--section-space) 48px;
+  padding: var(--section-space) var(--page-gutter);
   background: var(--color-cream);
   color: var(--color-wood);
 }
@@ -45,7 +45,7 @@
     rgba(36, 52, 39, 0.72) 36%,
     rgba(36, 52, 39, 0.28) 62%,
     rgba(36, 52, 39, 0.08) 100%
-  );
+    );
 }
 
 .certificate__form {
@@ -83,9 +83,15 @@
   min-width: 260px;
 }
 
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .certificate__form-title {
+    font-size: 40px;
+  }
+}
+
 @media (max-width: 1399px) {
   .certificate {
-    padding: var(--section-space) 24px;
+    padding: var(--section-space) var(--page-gutter);
   }
 
   .certificate__form {
@@ -98,9 +104,25 @@
   }
 }
 
+@media (min-width: 576px) and (max-width: 1199px) {
+  .certificate__form-title {
+    font-size: 28px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+  .certificate__form {
+    padding: 28px 24px;
+  }
+
+  .certificate__form-title {
+    font-size: 32px;
+  }
+}
+
 @media (max-width: 575px) {
   .certificate {
-    padding: var(--section-space) 16px;
+    padding: var(--section-space) var(--page-gutter);
   }
 
   .certificate__head {
@@ -119,7 +141,7 @@
       rgba(36, 52, 39, 0.88) 42%,
       rgba(36, 52, 39, 0.45) 68%,
       rgba(36, 52, 39, 0.12) 100%
-    );
+      );
   }
 
   .certificate__form {
@@ -161,9 +183,4 @@
     width: 100%;
     min-width: 0;
   }
-}
-
-// Reduce heading sizes earlier without changing the content layout.
-@media (min-width: 1400px) and (max-width: 1599px) {
-  .certificate__form-title { font-size: 40px; }
 }

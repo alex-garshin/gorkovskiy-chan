@@ -1,4 +1,5 @@
-// One overlay for every hero, including the contacts hero.
+/* One overlay for every hero, including the contacts hero. */
+
 .hero__bg::after,
 .house-hero__bg::after {
   content: '';
@@ -13,7 +14,7 @@
     color-mix(in srgb, var(--color-overlay) 14%, transparent) 55%,
     color-mix(in srgb, var(--color-overlay) 80%, transparent) 64%,
     var(--color-overlay) 100%
-  );
+    );
 }
 
 @media (width < 768px) {
@@ -23,6 +24,6 @@
       180deg,
       var(--color-overlay) 0%,
       color-mix(in srgb, var(--color-overlay) 0%, transparent) 100%
-    );
+      );
   }
 }

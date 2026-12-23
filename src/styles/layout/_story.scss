@@ -1,5 +1,5 @@
 .story {
-  padding: var(--section-space) 48px;
+  padding: var(--section-space) var(--page-gutter);
   background: var(--color-clay-warm);
   color: var(--color-white);
 }
@@ -78,8 +78,11 @@
 .story__lead,
 .story__outro {
   font-family: var(--font-sans);
+
   font-weight: 400;
+
   line-height: 1.45;
+
   color: var(--color-white);
 
   p {
@@ -107,9 +110,15 @@
   color: var(--color-white);
 }
 
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .story__title {
+    font-size: 40px;
+  }
+}
+
 @media (max-width: 1399px) {
   .story {
-    padding: var(--section-space) 24px;
+    padding: var(--section-space) var(--page-gutter);
   }
 
   .story__heading {
@@ -124,6 +133,12 @@
   .story__outro,
   .story__content .content {
     font-size: 22px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 1199px) {
+  .story__title {
+    font-size: 36px;
   }
 }
 
@@ -142,9 +157,15 @@
   }
 }
 
+@media (min-width: 576px) and (max-width: 767px) {
+  .story__title {
+    font-size: 32px;
+  }
+}
+
 @media (max-width: 575px) {
   .story {
-    padding: var(--section-space) 16px;
+    padding: var(--section-space) var(--page-gutter);
   }
 
   .story__heading {
@@ -243,9 +264,4 @@
   .story__content .content {
     font-size: 15px;
   }
-}
-
-// Reduce heading sizes earlier without changing the content layout.
-@media (min-width: 1400px) and (max-width: 1599px) {
-  .story__title { font-size: 40px; }
 }

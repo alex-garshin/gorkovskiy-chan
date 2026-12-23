@@ -48,8 +48,7 @@
   width: 16px;
   height: 1.5px;
   background: var(--color-beige);
-  transition:
-    transform 0.25s ease,
+  transition: transform 0.25s ease,
     opacity 0.25s ease;
 }
 
@@ -84,9 +83,12 @@
     color: var(--color-brown);
     visibility: hidden;
     pointer-events: none;
-    transition:
-      transform 0.3s ease,
+    transition: transform 0.3s ease,
       visibility 0.3s ease;
+    top: 0;
+    bottom: auto;
+    padding: 160px 40px 32px;
+    transform: translateY(-100%);
   }
 
   .is-menu-open .mnav {
@@ -139,13 +141,6 @@
     color: var(--color-brown);
     text-align: right;
   }
-
-  .mnav {
-    top: 0;
-    bottom: auto;
-    padding: 160px 40px 32px;
-    transform: translateY(-100%);
-  }
 }
 
 @media (max-width: 575px) {
@@ -166,8 +161,7 @@
     transform: translateY(calc(100% + env(safe-area-inset-bottom, 0px)));
     visibility: hidden;
     pointer-events: none;
-    transition:
-      transform 0.3s ease,
+    transition: transform 0.3s ease,
       visibility 0.3s ease;
   }
 
@@ -190,9 +184,10 @@
   .bar__book {
     width: 100%;
     min-width: 0;
-    height: 48px;
     padding: 0 12px;
     white-space: nowrap;
+    height: auto;
+    padding-block: 12px;
   }
 
   .bar__burger {

@@ -14,6 +14,11 @@ body {
   margin: 0;
   overflow-x: clip;
   max-width: 100%;
+  font-family: var(--font-sans);
+  font-size: var(--fs-text);
+  font-weight: 400;
+  color: var(--text);
+  background: var(--bg);
 }
 
 img {
@@ -41,13 +46,10 @@ button {
 :root {
   --font-sans: "Century Gothic", sans-serif;
   --font-display: "Belcanto Modern", serif;
-
   --fs-title: 50px;
-
   --fs-subtitle: 25px;
   --fs-text: 20px;
   --fs-text-sm: 14px;
-
   --color-forest: #546346;
   --color-forest-hover: #465737;
   --color-accent: #e99344;
@@ -71,24 +73,17 @@ button {
   --color-error: #e05a4f;
   --color-ink: #131313;
   --color-white: #ffffff;
-
   --text: #2b2b2b;
   --text-light: #ffffff;
   --bg: var(--color-cream);
-
   --color-overlay: #243427;
   --container: 1600px;
   --radius: 15px;
   --header-h: 133px;
   --bar-h: 97px;
-}
-
-body {
-  font-family: var(--font-sans);
-  font-size: var(--fs-text);
-  font-weight: 400;
-  color: var(--text);
-  background: var(--bg);
+  --section-space: 56px;
+  --page-gutter: 48px;
+  --fs-hero-title: 80px;
 }
 
 .h1,
@@ -142,7 +137,16 @@ body {
   font-size: var(--fs-text-sm);
 }
 
-@media (max-width: 1399px) {
+/* Vertical spacing for major content sections. */
+
+@media (max-width: 1599px) {
+  :root {
+    --page-gutter: 32px;
+    --fs-hero-title: 56px;
+  }
+}
+
+@media (min-width: 1400px) and (max-width: 1599px) {
   .h2 {
     font-size: 40px;
   }
@@ -152,12 +156,86 @@ body {
   }
 }
 
+@media (max-width: 1399px) {
+  .h2 {
+    font-size: 40px;
+  }
+
+  .h3 {
+    font-size: 28px;
+  }
+
+  :root {
+    --section-space: 40px;
+  }
+}
+
+@media (max-width: 1199px) {
+  :root {
+    --page-gutter: 24px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 1199px) {
+  :root {
+    --fs-text: 18px;
+    --fs-subtitle: 18px;
+  }
+
+  .h1 {
+    font-size: 44px;
+  }
+
+  .title {
+    font-size: 44px;
+  }
+
+  .h2 {
+    font-size: 36px;
+  }
+
+  .h3 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --page-gutter: 16px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+  :root {
+    --fs-text: 16px;
+    --fs-subtitle: 16px;
+    --section-space: 32px;
+  }
+
+  .h1 {
+    font-size: 36px;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+
+  .h2 {
+    font-size: 32px;
+  }
+
+  .h3 {
+    font-size: 26px;
+  }
+}
+
 @media (max-width: 575px) {
   :root {
-
     --fs-title: 32px;
     --fs-subtitle: 16px;
     --fs-text: 16px;
+    --section-space: 24px;
+    --fs-hero-title: 36px;
   }
 
   .h2 {
@@ -167,19 +245,4 @@ body {
   .h3 {
     font-size: 24px;
   }
-}
-
-/* Vertical spacing for major content sections. */
-:root { --section-space: 56px; }
-@media (max-width: 1399px) {
-  :root { --section-space: 40px; }
-}
-@media (max-width: 575px) {
-  :root { --section-space: 24px; }
-}
-
-// Reduce heading sizes earlier without changing the content layout.
-@media (min-width: 1400px) and (max-width: 1599px) {
-  .h2 { font-size: 40px; }
-  .h3 { font-size: 28px; }
 }

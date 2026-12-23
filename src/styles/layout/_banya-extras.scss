@@ -1,5 +1,5 @@
 .banya-extras {
-  padding: var(--section-space) 48px;
+  padding: var(--section-space) var(--page-gutter);
   background: var(--color-cream);
   overflow-x: clip;
   color: var(--color-wood);
@@ -17,7 +17,9 @@
 
 .banya-extras__slider {
   position: relative;
+
   max-width: var(--container);
+
   margin: 0 auto;
 }
 
@@ -82,9 +84,25 @@
   margin-top: 25px;
 }
 
+.banya-extra .dot-label {
+  color: var(--color-brown);
+}
+
+@media (min-width: 576px) and (max-width: 1599px) {
+  .banya-extra__text {
+    font-size: var(--fs-text);
+  }
+}
+
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .banya-extra__name {
+    font-size: 28px;
+  }
+}
+
 @media (max-width: 1399px) {
   .banya-extras {
-    padding: var(--section-space) 24px;
+    padding: var(--section-space) var(--page-gutter);
   }
 
   .banya-extra__media {
@@ -96,20 +114,33 @@
   }
 
   .banya-extra__text {
-    font-size: 16px;
+    font-size: var(--fs-text);
+  }
+
+}
+
+@media (min-width: 576px) and (max-width: 1199px) {
+  .banya-extra__media {
+    height: auto;
+    aspect-ratio: 4 / 3;
   }
 }
 
 @media (max-width: 991px) {
   .banya-extra__media {
-    height: 360px;
+    height: auto;
   }
+}
 
+@media (min-width: 576px) and (max-width: 767px) {
+  .banya-extra__name {
+    font-size: 26px;
+  }
 }
 
 @media (max-width: 575px) {
   .banya-extras {
-    padding: var(--section-space) 16px;
+    padding: var(--section-space) var(--page-gutter);
   }
 
   .banya-extras__title {
@@ -132,7 +163,7 @@
   }
 
   .banya-extra__text {
-    font-size: 14px;
+    font-size: var(--fs-text);
   }
 
   .banya-extra__lead {
@@ -142,11 +173,5 @@
   .banya-extra__text .banya-extra__lead + ul {
     margin-top: 12px;
   }
-}
 
-.banya-extra .dot-label { color: var(--color-brown); }
-
-// Reduce heading sizes earlier without changing the content layout.
-@media (min-width: 1400px) and (max-width: 1599px) {
-  .banya-extra__name { font-size: 28px; }
 }

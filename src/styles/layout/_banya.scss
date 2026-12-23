@@ -3,7 +3,7 @@
   display: flex;
   align-items: center;
   min-height: 520px;
-  padding: var(--section-space) 48px;
+  padding: var(--section-space) var(--page-gutter);
   color: var(--color-white);
   overflow: hidden;
 }
@@ -33,7 +33,7 @@
     rgba(36, 52, 39, 0.72) 34%,
     rgba(36, 52, 39, 0.32) 64%,
     rgba(36, 52, 39, 0.12) 100%
-  );
+    );
 }
 
 .banya__inner {
@@ -90,10 +90,16 @@
   line-height: 1;
 }
 
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .banya__title {
+    font-size: 44px;
+  }
+}
+
 @media (max-width: 1399px) {
   .banya {
     min-height: 420px;
-    padding: var(--section-space) 24px;
+    padding: var(--section-space) var(--page-gutter);
   }
 
   .banya__title {
@@ -114,11 +120,28 @@
   }
 }
 
+@media (min-width: 576px) and (max-width: 1199px) {
+  .banya__title {
+    font-size: 36px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 767px) {
+  .banya__title {
+    font-size: 36px;
+    margin-bottom: 28px;
+  }
+
+  .banya__actions {
+    margin-bottom: 32px;
+  }
+}
+
 @media (max-width: 575px) {
   .banya {
     align-items: stretch;
     min-height: 0;
-    padding: var(--section-space) 16px;
+    padding: var(--section-space) var(--page-gutter);
   }
 
   .banya__bg::after {
@@ -126,7 +149,7 @@
       rgba(36, 52, 39, 0.78) 0%,
       rgba(36, 52, 39, 0.72) 45%,
       rgba(36, 52, 39, 0.68) 100%
-    );
+      );
   }
 
   .banya__content {
@@ -135,8 +158,8 @@
 
   .banya__title {
     margin-bottom: 28px;
-    font-size: 48px;
     line-height: 1.05;
+    font-size: 36px;
   }
 
   .banya__text {
@@ -164,9 +187,4 @@
   .banya__price-value {
     font-size: 28px;
   }
-}
-
-// Reduce heading sizes earlier without changing the content layout.
-@media (min-width: 1400px) and (max-width: 1599px) {
-  .banya__title { font-size: 44px; }
 }

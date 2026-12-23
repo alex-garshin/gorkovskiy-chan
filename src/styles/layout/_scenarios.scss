@@ -1,12 +1,14 @@
 .scenarios {
-  padding: 0 48px var(--section-space);
+  padding: 0 var(--page-gutter) var(--section-space);
   background: var(--color-cream);
   overflow-x: clip;
 }
 
 .scenarios__inner {
   position: relative;
+
   max-width: var(--container);
+
   margin: 0 auto;
 }
 
@@ -35,6 +37,7 @@
   flex-direction: column;
   justify-content: flex-start;
   padding: 12px 8px 12px 32px;
+  min-width: 0;
 }
 
 .scenario__name {
@@ -49,9 +52,13 @@
 
 .scenario__copy {
   margin-top: auto;
+
   padding-top: 28px;
+
   font-size: 20px;
+
   line-height: 1.4;
+
   color: var(--color-white);
 
   p {
@@ -91,6 +98,7 @@
   border-radius: 15px;
   background: var(--color-card);
   color: var(--color-ink);
+  min-width: 0;
 }
 
 .scenario__house {
@@ -132,13 +140,21 @@
 
 .scenario__about {
   display: -webkit-box;
+
   -webkit-box-orient: vertical;
+
   -webkit-line-clamp: 9;
+
   line-clamp: 9;
+
   overflow: hidden;
+
   text-overflow: ellipsis;
+
   font-size: 20px;
+
   line-height: 1.45;
+
   color: var(--color-wood);
 
   p {
@@ -195,9 +211,40 @@
   font-size: 20px;
 }
 
+.scenario__label {
+  margin-bottom: 50px;
+}
+
+@media (min-width: 576px) and (max-width: 1599px) {
+  .scenario__copy {
+    font-size: 18px;
+  }
+
+  .scenario__about {
+    font-size: 18px;
+  }
+
+  .scenario__bottom {
+    flex-wrap: wrap;
+  }
+
+  .scenario__pick {
+    height: auto;
+    min-height: 48px;
+    padding: 12px 22px;
+    font-size: 20px;
+  }
+}
+
+@media (min-width: 1400px) and (max-width: 1599px) {
+  .scenario__name {
+    font-size: 40px;
+  }
+}
+
 @media (max-width: 1399px) {
   .scenarios {
-    padding: 0 24px var(--section-space);
+    padding: 0 var(--page-gutter) var(--section-space);
   }
 
   .scenario {
@@ -218,6 +265,51 @@
     margin-top: 28px;
     padding-top: 0;
   }
+
+}
+
+@media (min-width: 576px) and (max-width: 1199px) {
+  .scenario {
+    padding: 24px;
+    gap: 20px;
+  }
+
+  .scenario__card {
+    padding: 24px 20px;
+  }
+
+  .scenario__name {
+    font-size: 36px;
+  }
+
+  .scenario__label {
+    margin-bottom: 24px;
+  }
+
+  .scenario__copy {
+    margin-top: 20px;
+  }
+
+  .scenario__media {
+    height: 420px;
+  }
+
+  .scenario__house {
+    font-size: 28px;
+  }
+
+  .scenario__rating {
+    font-size: 16px;
+  }
+
+  .scenario__rating strong {
+    font-size: 16px;
+  }
+
+  .scenario__pick {
+    padding-inline: 20px;
+    font-size: 18px;
+  }
 }
 
 @media (max-width: 767px) {
@@ -231,9 +323,40 @@
   }
 }
 
+@media (min-width: 576px) and (max-width: 767px) {
+  .scenario {
+    padding: 20px;
+  }
+
+  .scenario__name {
+    font-size: 32px;
+  }
+
+  .scenario__copy {
+    font-size: 16px;
+  }
+
+  .scenario__about {
+    font-size: 16px;
+  }
+
+  .scenario__media {
+    height: 320px;
+  }
+
+  .scenario__pick {
+    padding-inline: 16px;
+    font-size: 16px;
+  }
+
+  .scenario__house {
+    font-size: 26px;
+  }
+}
+
 @media (max-width: 575px) {
   .scenarios {
-    padding: 0 16px var(--section-space);
+    padding: 0 var(--page-gutter) var(--section-space);
   }
 
   .scenario {
@@ -256,7 +379,7 @@
   }
 
   .scenario__house {
-    font-size: 40px;
+    font-size: 28px;
   }
 
   .scenario__card {
@@ -265,6 +388,7 @@
 
   .scenario__bottom {
     flex-wrap: wrap;
+    min-width: 0;
   }
 
   .scenario__price-value {
@@ -274,6 +398,8 @@
   .scenario__pick {
     min-width: 0;
     width: 100%;
+    height: auto;
+    padding-block: 12px;
   }
 
   .scenario__media {
@@ -297,14 +423,12 @@
     width: 18px;
     height: 18px;
   }
-}
 
-.scenario__label { margin-bottom: 50px; }
-@media (max-width: 575px) {
-  .scenario__label { margin-bottom: 30px; }
-}
+  .scenario__label {
+    margin-bottom: 30px;
+  }
 
-// Reduce heading sizes earlier without changing the content layout.
-@media (min-width: 1400px) and (max-width: 1599px) {
-  .scenario__name { font-size: 40px; }
+  .scenario__price {
+    flex-wrap: wrap;
+  }
 }
