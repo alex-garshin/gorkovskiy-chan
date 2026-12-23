@@ -11,7 +11,7 @@ const root = import.meta.dirname
 function redirectDirectoryPages(server) {
   server.middlewares.use((req, res, next) => {
     const url = new URL(req.url, 'http://localhost')
-    if (!['/about', '/events', '/contacts', '/house', '/banya', '/totems', '/totems/card'].includes(url.pathname)) {
+    if (!['/about', '/events', '/contacts', '/house', '/banya', '/totems', '/totems/card', '/popup'].includes(url.pathname)) {
       next()
       return
     }
@@ -51,6 +51,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve(root, 'index.html'),
+        popup: resolve(root, 'popup/index.html'),
         about: resolve(root, 'about/index.html'),
         house: resolve(root, 'house/index.html'),
         banya: resolve(root, 'banya/index.html'),
