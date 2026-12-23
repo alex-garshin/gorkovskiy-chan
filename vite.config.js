@@ -11,7 +11,7 @@ const root = import.meta.dirname
 function redirectDirectoryPages(server) {
   server.middlewares.use((req, res, next) => {
     const url = new URL(req.url, 'http://localhost')
-    if (!['/about', '/events', '/contacts', '/house', '/banya', '/totems', '/totems/card', '/popup'].includes(url.pathname)) {
+    if (!['/about', '/events', '/contacts', '/house', '/banya', '/totems', '/totems/card', '/popup', '/privacy'].includes(url.pathname)) {
       next()
       return
     }
@@ -34,7 +34,7 @@ export default defineConfig({
         const path = String(pagePath).replaceAll('\\', '/')
         return {
           exhibit: path.includes('/totems/card/') ? exhibits[0] : undefined,
-          home: /\/(house|banya|contacts|totems|events|about)(\/|$)/.test(path) ? '/' : '',
+          home: /\/(house|banya|contacts|totems|events|about|privacy|popup)(\/|$)/.test(path) ? '/' : '',
         }
       },
     }),
@@ -52,6 +52,7 @@ export default defineConfig({
       input: {
         main: resolve(root, 'index.html'),
         popup: resolve(root, 'popup/index.html'),
+        privacy: resolve(root, 'privacy/index.html'),
         about: resolve(root, 'about/index.html'),
         house: resolve(root, 'house/index.html'),
         banya: resolve(root, 'banya/index.html'),
