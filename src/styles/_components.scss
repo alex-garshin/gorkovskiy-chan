@@ -726,6 +726,18 @@
   }
 }
 
+@media (min-width: 1200px) and (max-width: 1599px) {
+  .btn {
+    height: 48px;
+    padding-block: 0;
+    font-size: 18px;
+  }
+
+  .field__input {
+    height: 48px;
+  }
+}
+
 // Keep the outer half of each arrow inside the 32px page gutter.
 @media (max-width: 1599px) {
   .slider-nav {

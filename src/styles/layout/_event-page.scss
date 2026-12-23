@@ -422,6 +422,12 @@
   }
 }
 
+@media (min-width: 1200px) and (max-width: 1599px) {
+  .events-formats__tabs .btn {
+    font-size: 18px;
+  }
+}
+
 @media (max-width: 991px) {
   .birthday-gift__inner, .event-request__inner {
     grid-template-columns: 1fr;
