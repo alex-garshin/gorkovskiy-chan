@@ -100,7 +100,7 @@ if (root) {
     dialog.querySelector('#review-dialog-title').textContent = card.querySelector('.review-card__name').textContent
     dialog.querySelector('[data-review-meta]').replaceChildren(...[...card.querySelector('.review-card__meta').childNodes].map(node => node.cloneNode(true)))
     dialog.querySelector('[data-review-photo]').replaceChildren(full.querySelector('img').cloneNode(true))
-    dialog.querySelector('[data-review-text]').replaceChildren(full.querySelector('p').cloneNode(true))
+    dialog.querySelector('[data-review-text]').replaceChildren(...[...full.querySelectorAll('p')].map(paragraph => paragraph.cloneNode(true)))
     for (const button of dialog.querySelectorAll('[data-review-prev], [data-review-next]')) button.hidden = filtered.length < 2
   }
 
