@@ -220,6 +220,11 @@
 }
 
 @media (max-width: 575px) {
+  .page--contacts > .booking {
+    margin: -100px auto 0;
+    padding-inline: var(--page-gutter);
+  }
+
   .contacts-hero {
     min-height: 540px;
     padding: 140px 20px 180px;

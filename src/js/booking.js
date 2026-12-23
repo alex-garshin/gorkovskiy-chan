@@ -1,4 +1,4 @@
-const booking = document.querySelector('main > .booking')
+const booking = document.querySelector('main:not(.page--contacts) > .booking')
 
 if (booking) {
   const section = booking.nextElementSibling

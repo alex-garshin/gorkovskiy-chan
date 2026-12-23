@@ -35,8 +35,7 @@
 
   /* These sections are full-width; other parents already supply their gutters. */
 
-  .events-formats > .booking,
-  .contacts > .booking {
+  .events-formats > .booking {
     padding-inline: var(--page-gutter);
   }
 }
