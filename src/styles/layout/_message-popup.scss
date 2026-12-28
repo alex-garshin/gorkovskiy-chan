@@ -16,7 +16,8 @@
   }
 }
 
-.message-popup__close {
+.message-popup__close,
+.video-popup__close {
   position: absolute;
   top: 24px;
   right: 24px;
@@ -77,7 +78,8 @@
     padding: 28px 24px;
   }
 
-  .message-popup__close {
+  .message-popup__close,
+  .video-popup__close {
     top: 16px;
     right: 16px;
   }
@@ -97,6 +99,8 @@
 
 .message-popup-demo {
   display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
   align-items: center;
   justify-content: center;
   min-height: 100dvh;
@@ -105,7 +109,8 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .message-popup__close {
+  .message-popup__close,
+  .video-popup__close {
     transition: none;
   }
 }

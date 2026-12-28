@@ -1,0 +1,34 @@
+.video-popup {
+  box-sizing: border-box;
+  width: 1100px;
+  max-width: calc(100% - 32px);
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  padding: 10px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--color-review-card);
+
+  &::backdrop {
+    background: rgba(61, 38, 22, .45);
+    backdrop-filter: blur(5px);
+  }
+}
+
+.video-popup__video {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #000;
+
+  iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+}
+
+.video-popup__close {
+  z-index: 1;
+}

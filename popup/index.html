@@ -10,7 +10,10 @@
   <body>
     <main class="message-popup-demo">
       <button class="btn btn-or" type="button" data-message-popup-open>Проверить попап</button>
+      <button class="btn btn-or" type="button" data-video="https://vkvideo.ru/video-207039400_456241477">Видео по ссылке</button>
+      <button class="btn btn-or" type="button" data-video='<iframe src="https://vk.ru/video_ext.php?oid=-207039400&id=456241477&hash=acb213cc3f6e7f55&hd=3" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock;" frameborder="0" allowfullscreen></iframe>'>Видео из iframe</button>
     </main>
     {{> message-popup}}
+    {{> video-popup}}
   </body>
 </html>
