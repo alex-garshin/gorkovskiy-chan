@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Личный кабинет — Горьковский Чан</title>
+    <link rel="stylesheet" href="/src/styles/main.scss" />
+  </head>
+  <body>
+    {{> page-header}}
+    <main class="page page--text page--travelline">
+      <section class="contacts-hero" aria-label="Этно-пространство Горьковский Чан">
+        <div class="hero__bg" aria-hidden="true"><img src="/img/all-page/image%201.png" alt="" fetchpriority="high" /></div>
+        <a class="contacts-hero__logo hero-logo-link" href="/" aria-label="Горьковский Чан — главная"><img src="/img/bg/logo.svg" alt="" /></a>
+      </section>
+      {{> booking plain=true}}
+      <article class="travel-page" aria-labelledby="travel-page-title">
+        <h1 class="h2" id="travel-page-title">Личный кабинет</h1>
+        <div id="tl-guest-account"></div>
+      </article>
+    </main>
+    {{> footer}}
+    <script type="module" src="/src/js/menu.js"></script>
+    <script type="module" src="/src/js/bar.js"></script>
+  </body>
+</html>

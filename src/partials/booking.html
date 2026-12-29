@@ -1,3 +1,7 @@
-<div class="booking{{#unless plain}} reveal{{/unless}}"{{#if bookingId}} id="booking"{{/if}} aria-hidden="true">
-  <div class="booking__box"></div>
+<div class="booking"{{#if bookingId}} id="booking"{{/if}} role="region" aria-label="Поиск свободных домиков">
+  <div class="booking__box" id="block-search">
+    <div id="tl-search-form" class="tl-container">
+      <a href="/booking/">Найти свободный домик</a>
+    </div>
+  </div>
 </div>

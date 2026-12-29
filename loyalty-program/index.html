@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Программа лояльности — Горьковский Чан</title>
+    <link rel="stylesheet" href="/src/styles/main.scss" />
+  </head>
+  <body>
+    {{> page-header}}
+    <main class="page page--text page--travelline">
+      <section class="contacts-hero" aria-label="Этно-пространство Горьковский Чан">
+        <div class="hero__bg" aria-hidden="true"><img src="/img/all-page/image%201.png" alt="" fetchpriority="high" /></div>
+        <a class="contacts-hero__logo hero-logo-link" href="/" aria-label="Горьковский Чан — главная"><img src="/img/bg/logo.svg" alt="" /></a>
+      </section>
+      {{> booking plain=true}}
+      <article class="travel-page" aria-labelledby="travel-page-title">
+        <h1 class="h2" id="travel-page-title">Программа лояльности</h1>
+                <div id="tl-loyalty-container">
+            <div id="tl-loyalty">
+                <!--  Контейнер карточек  -->
+                <div class="tl-cards-container">
+                    <!--    Карточка    -->
+                    <div class="tl-card">
+                        <div class="tl-card-img">
+                            <img fetchpriority="high" decoding="async" src="/img/loyalty/card-3.png" width="380" height="247" alt="Скидочная карта Индеец Племени">
+                        </div>
+
+                        <div class="tl-card-text">
+                            <div class="tl-card-text-container">
+                                <div class="tl-card-title-container">
+                                    <h3 class="tl-card-title">Индеец Племени</h3>
+                                    <span class="tl-card-discount">Скидка 3%</span>
+                                </div>
+                                <ul class="tl-card-description">
+                                    <li class="tl-card-description-item">Присваивается после регистрации в программе лояльности</li>
+                                    <li class="tl-card-description-item">10% процентов от суммы бронирования можно оплатить баллами</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <!--    /Карточка    -->
+
+                    <!--    Карточка    -->
+                    <div class="tl-card">
+                        <div class="tl-card-img">
+                            <img decoding="async" src="/img/loyalty/card-5.png" width="380" height="247" alt="Скидочная карта Шаман">
+                        </div>
+
+                        <div class="tl-card-text">
+                            <div class="tl-card-text-container">
+                                <div class="tl-card-title-container">
+                                    <h3 class="tl-card-title">Шаман</h3>
+                                    <span class="tl-card-discount">Скидка 5%</span>
+                                </div>
+                                <ul class="tl-card-description">
+                                    <li class="tl-card-description-item">Присваивается при накоплении 40000 руб.</li>
+                                    <li class="tl-card-description-item">20% процентов от суммы бронирования можно оплатить баллами</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <!--    /Карточка    -->
+
+                    <!--    Карточка    -->
+                    <div class="tl-card">
+                        <div class="tl-card-img">
+                            <img decoding="async" src="/img/loyalty/card-6.png" width="380" height="247" alt="Скидочная карта Целитель">
+                        </div>
+
+                        <div class="tl-card-text">
+                            <div class="tl-card-text-container">
+                                <div class="tl-card-title-container">
+                                    <h3 class="tl-card-title">Целитель</h3>
+                                    <span class="tl-card-discount">Скидка 6%</span>
+                                </div>
+                                <ul class="tl-card-description">
+                                    <li class="tl-card-description-item">Присваивается при накоплении 100000 руб.</li>
+                                    <li class="tl-card-description-item">30% процентов от суммы бронирования можно оплатить баллами</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <!--    /Карточка    -->
+
+                    <!--    Карточка    -->
+                    <div class="tl-card">
+                        <div class="tl-card-img">
+                            <img decoding="async" src="/img/loyalty/card-7.png" width="380" height="247" alt="Скидочная карта Вождь">
+                        </div>
+
+                        <div class="tl-card-text">
+                            <div class="tl-card-text-container">
+                                <div class="tl-card-title-container">
+                                    <h3 class="tl-card-title">Вождь</h3>
+                                    <span class="tl-card-discount">Скидка 7%</span>
+                                </div>
+                                <ul class="tl-card-description">
+                                    <li class="tl-card-description-item">Присваивается при накоплении 150000 руб.</li>
+                                    <li class="tl-card-description-item">30% процентов от суммы бронирования можно оплатить баллами</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <!--    /Карточка    -->
+
+                    <!--    Карточка    -->
+                    <div class="tl-card">
+                        <div class="tl-card-img">
+                            <img decoding="async" src="/img/loyalty/card-10.png" width="380" height="247" alt="Скидочная карта Горьковчанин">
+                        </div>
+
+                        <div class="tl-card-text">
+                            <div class="tl-card-text-container">
+                                <div class="tl-card-title-container">
+                                    <h3 class="tl-card-title">Горьковчанин</h3>
+                                    <span class="tl-card-discount">Скидка 10%</span>
+                                </div>
+                                <ul class="tl-card-description">
+                                    <li class="tl-card-description-item">Присваивается при накоплении 360000 руб.</li>
+                                    <li class="tl-card-description-item">40% процентов от суммы бронирования можно оплатить баллами</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <!--    /Карточка    -->
+
+                </div>
+                <!--  /Контейнер карточек  -->
+
+                <!--  Текст после карт  -->
+                <div class="tl-info">
+                    <p class="tl-loyalty-title">
+                        Условия участия в программе лояльности:
+                    </p>
+                    <p class="tl-loyalty-description">
+                        1. Чтобы стать участником нашей программы лояльности, необходимо зарегистрироваться и всегда бронировать проживание на нашем официальном сайте через личный кабинет.<br>
+                        2. После регистрации карта будет выпущена автоматически. Информация о карте будет отправлена на адрес электронной почты, указанный при регистрации.<br>
+                        3. Баллы начисляются в течение пяти дней после выезда.<br>
+                        4. Списать баллы можно только в момент следующего бронирования.<br>
+                        5. При отмене бронирования баллы не возвращаются.<br>
+                        6. Баллами нельзя оплатить дополнительные услуги.<br>
+                        7. Баллами можно оплатить только актуальные тарифы на проживание.<br>
+                        8. Процент списания баллов зависит от уровня лояльности.<br>
+                        9. Неиспользованные баллы сгорают через 6 месяцев после их начисления.<br>
+                        10. Для получения и использования баллов необходимо при бронировании указать свою электронную почту.
+                    </p>
+                </div>
+
+                <div class="tl-btn-container">
+                    <a href="/lk/" class="btn btn-or tl-btn-loyalty">Личный кабинет</a>
+                </div>
+            </div>
+        </div>
+
+      </article>
+    </main>
+    {{> footer}}
+    <script type="module" src="/src/js/menu.js"></script>
+    <script type="module" src="/src/js/bar.js"></script>
+  </body>
+</html>

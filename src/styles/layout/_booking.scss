@@ -11,6 +11,17 @@
   margin: 0 auto;
   border-radius: 20px;
   background: var(--color-clay);
+  padding: 20px;
+}
+
+.tl-container {
+  width: 100%;
+  min-height: 160px;
+}
+
+#block-search iframe {
+  display: block;
+  width: 100% !important;
 }
 
 @media (max-width: 1399px) {

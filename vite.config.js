@@ -11,7 +11,7 @@ const root = import.meta.dirname
 function redirectDirectoryPages(server) {
   server.middlewares.use((req, res, next) => {
     const url = new URL(req.url, 'http://localhost')
-    if (!['/about', '/events', '/contacts', '/house', '/banya', '/totems', '/totems/card', '/popup', '/privacy'].includes(url.pathname)) {
+    if (!['/about', '/events', '/contacts', '/house', '/banya', '/totems', '/totems/card', '/popup', '/privacy', '/booking', '/loyalty-program', '/lk'].includes(url.pathname)) {
       next()
       return
     }
@@ -34,7 +34,7 @@ export default defineConfig({
         const path = String(pagePath).replaceAll('\\', '/')
         return {
           exhibit: path.includes('/totems/card/') ? exhibits[0] : undefined,
-          home: /\/(house|banya|contacts|totems|events|about|privacy|popup)(\/|$)/.test(path) ? '/' : '',
+          home: /\/(house|banya|contacts|totems|events|about|privacy|popup|booking|loyalty-program|lk)(\/|$)/.test(path) ? '/' : '',
         }
       },
     }),
@@ -52,6 +52,9 @@ export default defineConfig({
       input: {
         main: resolve(root, 'index.html'),
         popup: resolve(root, 'popup/index.html'),
+        booking: resolve(root, 'booking/index.html'),
+        loyalty: resolve(root, 'loyalty-program/index.html'),
+        account: resolve(root, 'lk/index.html'),
         privacy: resolve(root, 'privacy/index.html'),
         about: resolve(root, 'about/index.html'),
         house: resolve(root, 'house/index.html'),
