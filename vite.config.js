@@ -1,9 +1,6 @@
 import { defineConfig } from 'vite'
 import { resolve } from 'node:path'
 import handlebars from 'vite-plugin-handlebars'
-import { readFileSync } from 'node:fs'
-
-const exhibits = JSON.parse(readFileSync(new URL('./src/data/exhibits.json', import.meta.url), 'utf8'))
 
 const root = import.meta.dirname
 
@@ -33,7 +30,6 @@ export default defineConfig({
       context(pagePath) {
         const path = String(pagePath).replaceAll('\\', '/')
         return {
-          exhibit: path.includes('/totems/card/') ? exhibits[0] : undefined,
           home: /\/(house|banya|contacts|totems|events|about|privacy|popup|booking|loyalty-program|lk)(\/|$)/.test(path) ? '/' : '',
         }
       },

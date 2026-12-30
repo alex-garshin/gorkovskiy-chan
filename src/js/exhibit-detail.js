@@ -1,35 +1,7 @@
-import exhibits from '../data/exhibits.json'
-
-const id = new URLSearchParams(window.location.search).get('id')
-const exhibit = exhibits.find((item) => item.id === id) || exhibits[0]
-const detail = document.querySelector('.exhibit-detail')
-
-if (detail) {
-  document.title = `${exhibit.title} — Горьковский Чан`
-  detail.querySelector('#exhibit-title').textContent = exhibit.title
-  detail.querySelector('.exhibit-detail__category').textContent = exhibit.label
-  detail.querySelector('.exhibit-detail__back').href = `/totems/?category=${exhibit.category}#collection`
-  const paragraphs = detail.querySelectorAll('.exhibit-detail__text p')
-  paragraphs[0].textContent = exhibit.history
-  paragraphs[1].textContent = exhibit.meaning
-  detail.querySelector('[data-main-photo]').alt = `${exhibit.title} — временное фото территории`
-  detail.querySelectorAll('.exhibit-detail__symbols li').forEach((symbol, index) => {
-    symbol.querySelector('strong').textContent = exhibit.symbols[index].text
-    symbol.querySelector('.exhibit-detail__icon').src = `/img/icon/totem-card-img-${index + 1}.svg`
-  })
-  const painting = exhibit.category === 'paintings'
-  const previous = detail.querySelector('[data-exhibit-prev]')
-  const next = detail.querySelector('[data-exhibit-next]')
-  previous.href = `/totems/card/?id=${exhibit.previous}`
-  next.href = `/totems/card/?id=${exhibit.next}`
-  previous.querySelector('span').textContent = painting ? 'Предыдущая картина' : 'Предыдущий тотем'
-  next.querySelector('span').textContent = painting ? 'Следующая картина' : 'Следующий тотем'
-  detail.querySelector('.exhibit-detail__counter').textContent = `${exhibit.position} / ${exhibit.total}`
-}
-
 document.querySelectorAll('[data-exhibit-gallery]').forEach((gallery) => {
   const photo = gallery.querySelector('[data-main-photo]')
   const thumbs = [...gallery.querySelectorAll('[data-photo-position]')]
+  const originalAlt = photo.alt
   const dialog = document.querySelector('.exhibit-lightbox')
   const enlarged = dialog.querySelector('img')
   const opener = gallery.querySelector('.exhibit-detail__expand')
@@ -40,9 +12,10 @@ document.querySelectorAll('[data-exhibit-gallery]').forEach((gallery) => {
 
   const updatePhoto = (image, animate) => {
     animations.get(image)?.cancel()
-    image.src = thumbs[current].querySelector('img').src
+    const thumbnail = thumbs[current].querySelector('img')
+    image.src = thumbnail.src
     image.style.objectPosition = thumbs[current].dataset.photoPosition
-    image.alt = `${exhibit.title} — ${thumbs[current].getAttribute('aria-label')}`
+    image.alt = thumbnail.alt || originalAlt
     if (animate && !reducedMotion.matches) {
       animations.set(image, image.animate([
         { opacity: 0, transform: 'scale(1.025)' },

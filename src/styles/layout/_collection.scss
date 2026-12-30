@@ -70,10 +70,27 @@
     background: var(--color-clay);
     transition: transform 0.3s ease;
   }
+}
 
-  &.is-paintings::before {
-    transform: translateX(100%);
+/* Collection categories can wrap; the indicator follows the selected button. */
+[data-collection] .collection__tabs {
+  flex-wrap: wrap;
+
+  &::before {
+    top: var(--tab-top, 12px);
+    bottom: auto;
+    left: var(--tab-left, 12px);
+    width: var(--tab-width, 0px);
+    height: var(--tab-height, 0px);
+    transition: left 0.3s ease, top 0.3s ease, width 0.3s ease, height 0.3s ease;
   }
+}
+
+[data-collection] .collection__tab {
+  flex: 1 1 160px;
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 .collection__tab {
@@ -228,6 +245,7 @@
 
 @media (prefers-reduced-motion: reduce) {
   .collection__tabs::before,
+  [data-collection] .collection__tabs::before,
   .collection__tab {
     transition: none;
   }
